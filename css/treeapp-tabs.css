@@ -1,0 +1,82 @@
+ul.treeapp-tabs {
+  margin-left: 0;
+  margin-bottom: 10px;
+  text-align: center;
+  border-bottom: 2px solid #ffe270
+}
+
+ul.treeapp-tabs li {
+  list-style-type: none;
+  display: inline;
+  line-height: 34px;
+  padding: 10px;
+  background: #e1f0b
+  4
+}
+
+ul.treeapp-tabs li:hover {
+  background: #ffe270
+}
+
+ul.treeapp-tabs li.current {
+  background: #ffe270
+}
+
+ul.treeapp-tabs li.locked {
+  background-image: url(/images/icons/nav-locked.png.pagespeed.ce.Eu6d3dWI-Y.png);
+  background-color: #e1f0b4;
+  background-repeat: no-repeat;
+  background-position: 95% center
+}
+
+ul.treeapp-tabs a:link {
+  text-decoration: none
+}
+
+ul.treeapp-tabs {
+  margin-left: 0;
+  text-align: center;
+  border-bottom: 2px solid #ffe270
+}
+
+ul.treeapp-tabs li {
+  list-style-type: none;
+  display: inline-block;
+  padding: 3px 5px;
+  background: #e1f0b4;
+  line-height: inherit;
+  margin-left: 1px;
+  margin-right: 1px
+}
+
+ul.treeapp-tabs li:hover {
+  background: #ffe270;
+  margin-left: 0;
+  margin-right: 0
+}
+
+ul.treeapp-tabs li.current {
+  background: #ffe270
+}
+
+ul.treeapp-tabs li.locked {
+  background-image: url(https://wikitree.com/images/icons/nav-locked.png.pagespeed.ce.Eu6d3dWI-Y.png);
+  background-color: #e1f0b4;
+  background-repeat: no-repeat;
+  background-position: 95% center
+}
+
+ul.treeapp-tabs a:link {
+  text-decoration: none;
+  margin-left: 0;
+  margin-right: 0
+}
+
+label.treeapp-settings {
+  padding-right: 0.4em;
+  cursor: pointer;
+}
+input.treeapp-settings {
+  cursor: pointer;
+}
+/* P

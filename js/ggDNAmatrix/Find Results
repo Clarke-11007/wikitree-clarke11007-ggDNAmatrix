@@ -1,0 +1,2421 @@
+Searching 5 files for "need_login.*show" (regex)
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  357: 										$('#need_login').show();
+  366: 							$('#need_login').show();
+
+2 matches in 1 file
+
+
+Searching 5 files for "document.title" (regex)
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  309: 		document.title = ":"+lilAppName;
+
+1 match in 1 file
+
+
+Searching 7 files for "highlightAncOfRoot" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 7659: function highlightAncOfRoot(ahnNum) {
+ 7815:   //console.log("highlightAncOfRoot",ahnNum, "turning: " + OnOff);
+
+<untitled 2056> (isUp):
+  116: highlightAncOfRoot
+
+<untitled 2059> (let fns = ["isUp",):
+  116: "highlightAncOfRoot", 
+
+4 matches across 3 files
+
+
+Searching 12 files for "getInitialInfo" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  313:   getInitialInfo( parametersArray , preMessage);
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 7358:   getInitialInfo( parametersArray , preMessage);
+
+2 matches across 2 files
+
+
+Searching 12 files for "hideMCard" (regex)
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+  203: function hideMCard() {
+  204:   console.log("hideMCard function called");
+
+<untitled 2056> (isUp):
+    4: hideMCard
+
+3 matches across 2 files
+
+
+Searching 12 files for ""AppInfo"" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  319:   // document.getElementById( "AppInfo").style.display = 'none';
+  741:   document.getElementById("AppInfo").innerHTML = "";
+  806:   document.getElementById("AppInfo").innerHTML = "";
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  525: 		<div id="AppInfo">ggDNAmatrix info goes here</div><BR>
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 7198:   document.getElementById("AppInfo").innerHTML = "";
+ 7263:   document.getElementById("AppInfo").innerHTML = "";
+ 7359:   document.getElementById( "AppInfo").style.display = 'none';
+ 7507: //   document.getElementById( "AppInfo").style.display = 'block';
+ 7508: //   // document.getElementById( "AppInfo").style.display = 'none';
+
+9 matches across 3 files
+
+
+Searching 12 files for "ion retrieveTesters" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  126: function retrieveTestersAncestorsFromWikiTree() {
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 2973: function retrieveTestersAncestorsFromWikiTree() {
+
+2 matches across 2 files
+
+
+Searching 12 files for "testerCrossReference =" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  128:   currentMatrix.testerCrossReference = {};
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 2975:   currentMatrix.testerCrossReference = {};
+
+2 matches across 2 files
+
+
+Searching 12 files for "percentOfTerminalX" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+   51: // var percentOfTerminalXAncChrome = [];
+   52: // var percentOfTerminalXAncChromeMale = [];
+   53: // var percentOfTerminalXAncChromeFemale = [];
+  311:   // percentOfTerminalXAncChrome = [];
+  312:   // percentOfTerminalXAncChromeMale = [];
+  313:   // percentOfTerminalXAncChromeFemale = [];
+ 3807:             howMuchX =   percentOfTerminalXAncChromeMale[ arrayOfggDNAmatrix[j][4][whichK] ];
+ 3812:             howMuchX =   percentOfTerminalXAncChromeFemale[ arrayOfggDNAmatrix[j][4][whichK] ];            
+ 3813:             // //console.log("segmentWidth for Girlie is ",segmentWidth, " based on " , percentOfTerminalXAncChromeFemale[ arrayOfggDNAmatrix[j][4][whichK] ]);
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAglobals.js:
+   10: var percentOfTerminalXAncChrome = [];
+   11: var percentOfTerminalXAncChromeMale = [];
+   12: var percentOfTerminalXAncChromeFemale = [];
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+   12: // var percentOfTerminalXAncChrome = [];
+   13: // var percentOfTerminalXAncChromeMale = [];
+   14: // var percentOfTerminalXAncChromeFemale = [];
+  180: // percentOfTerminalXAncChromeMale = [];  --> array of % that an ancestor COULD have (if all recombinations were 50% exactly) for MALE descendants - index is the AhnenNumber of the ancestor in question
+  181: // percentOfTerminalXAncChromeFemale = []; --> same thing, for FEMALE descendants (amounts inherited are different for male and female, and not all ancestors are contributors)
+ 7351:   percentOfTerminalXAncChrome = [];
+ 7352:   percentOfTerminalXAncChromeMale = [];
+ 7353:   percentOfTerminalXAncChromeFemale = [];
+ 7824:   percentOfTerminalXAncChrome[ahnenNum] = amountPCent;
+ 7849:   assignXAncChromePercentByGender( 100, 3, 1,  1*maxGenNum + 3.0, percentOfTerminalXAncChromeMale);
+ 7850:   assignXAncChromePercentByGender( 50, 2, 1,  1*maxGenNum + 3.0, percentOfTerminalXAncChromeFemale);
+ 7851:   assignXAncChromePercentByGender( 50, 3, 1,  1*maxGenNum + 3.0, percentOfTerminalXAncChromeFemale);
+ 9104:             howMuchX =   percentOfTerminalXAncChromeMale[ arrayOfggDNAmatrix[j][4][whichK] ];
+ 9109:             howMuchX =   percentOfTerminalXAncChromeFemale[ arrayOfggDNAmatrix[j][4][whichK] ];            
+ 9110:             // //console.log("segmentWidth for Girlie is ",segmentWidth, " based on " , percentOfTerminalXAncChromeFemale[ arrayOfggDNAmatrix[j][4][whichK] ]);
+
+27 matches across 3 files
+
+
+Searching 12 files for "highlightedAncOfRoot" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+   59: // var highlightedAncOfRoot = 0;
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAglobals.js:
+   18: var highlightedAncOfRoot = 0;
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+   20: // var highlightedAncOfRoot = 0;
+ 8021:   let oldLegend = document.getElementById("upperLegendAncOfRoot" + highlightedAncOfRoot);
+ 8024:   //console.log("Legends:", oldLegend, newLegend, highlightedAncOfRoot, ahnNum, newLegend.style);
+ 8062:   if (ahnNum == highlightedAncOfRoot) {
+ 8164:     if (highlightedAncOfRoot > 0) {
+ 8165:       OnOff += " ; turning OFF " + highlightedAncOfRoot;
+ 8179:     highlightedAncOfRoot = 0;
+ 8181:     highlightedAncOfRoot = ahnNum;
+
+10 matches across 3 files
+
+
+Searching 12 files for "xMatchJump" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAglobals.js:
+  161: var xMatchJumpMenu0 = "";
+  162: var xMatchJumpMenu1 = "";
+  163: var xMatchJumpMenu2 = "";
+
+3 matches in 1 file
+
+
+Searching 12 files for "PeopleOnXTree" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAglobals.js:
+  160: var PeopleOnXTree = {};
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 8428:   let DBuffer = (PeopleOnXTree.maxNumsAndSpacers - PeopleOnXTree["Gen" + gen].list.length - PeopleOnXTree["Spacers" + gen].list[PeopleOnXTree["Spacers" + gen].list.length - 1])/2;
+ 8429:   let xNum = originalXNum + DBuffer + PeopleOnXTree["Spacers" + gen].list[originalXNum];
+ 8432:   let theHighlightNum = PeopleOnXTree.highlightInfo.length;
+ 8452:   let whereInListIsXTerminalAnc = PeopleOnXTree.terminalXAncsIDs.indexOf(ID);
+ 8470:   PeopleOnXTree.highlightInfo.push(theHighlightInfo.toUpperCase());
+ 8701:     //PeopleOnXTree.linesInfo.push(x0,y0, PeopleOnXTree[DadID].x0, PeopleOnXTree[DadID].y0, "Dad", MomID, DadID, false);
+ 8720:   for (var i = 0; i < PeopleOnXTree.linesInfo.length; i++) {
+ 8721:     // console.log(PeopleOnXTree.linesInfo[i]);
+ 8722:     linesToSort.push(PeopleOnXTree.linesInfo[i][DAD_ID] + "|" + PeopleOnXTree.linesInfo[i][MOM_ID] + "_" + i);
+ 8738:     let thisLineInfo = PeopleOnXTree.linesInfo[thisNum];
+ 8936:   let theHighlightNum = PeopleOnXTree.highlightInfo.length;
+ 8938:   for (var i = 0; i < PeopleOnXTree.highlightInfo.length; i++) {
+ 8939:     let theHighlightInfo = PeopleOnXTree.highlightInfo[i]
+ 8976: function buildTreeOnPageFromPeopleOnXTreeObject() {
+ 8984:   let theHTML = header4thisDIV + "<DIV style='position:absolute;'><SVG width=" + ((boxWidth + 10) * PeopleOnXTree.maxNumsAndSpacers + 125 ) + " height=" + ((boxHeight + boxDY + 10) * PeopleOnXTree.numOfGens + 125 ) + ">";
+ 8985:   theHTML += '<rect  x=0 y=0 width=' + ((boxWidth + 10) * PeopleOnXTree.maxNumsAndSpacers + 125 ) + ' height=' + ((boxHeight + boxDY + 10) * PeopleOnXTree.numOfGens + 125 ) + ' style="fill:#FDFDFD;stroke:#FDFDFD;stroke-width:5;opacity:1" />';
+ 8987:   for (var g = 0; g <= PeopleOnXTree.numOfGens; g++) {
+ 8989:     for (var i = 0; i < PeopleOnXTree["Gen" + g].list.length; i++) {
+ 8990:       let thisID = PeopleOnXTree["Gen" + g].list[i];
+
+<untitled 2056> (isUp):
+  137: buildTreeOnPageFromPeopleOnXTreeObject
+
+29 matches across 3 files
+
+
+Searching 12 files for "createBoxForPerson" (regex)
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 8417: function createBoxForPerson(ID, gen, originalXNum) {
+ 8994:       theHTML += createBoxForPerson(thisID, g, i);
+
+<untitled 2056> (isUp):
+  130: createBoxForPerson
+
+3 matches across 2 files
+
+
+Searching 12 files for "modeDetails" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  790:   document.getElementById("TourDetails").innerHTML = "<H1>" + modeH1s[thisModeNum] + "</H1>" + loggedInAs + beginBlobTable +  modeDetails[thisModeNum] + endBlobTable + explainImg + endTour;
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAglobals.js:
+  165: var modeDetails = [
+
+~/Sites/WTapps/js/ggDNAmatrix/modeDescriptions.js:
+    1: var modeDetails = [
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 7262:   document.getElementById("TourDetails").innerHTML = "<H1>" + modeH1s[thisModeNum] + "</H1>" + loggedInAs + beginBlobTable +  modeDetails[thisModeNum] + endBlobTable + explainImg + endTour;
+
+4 matches across 4 files
+
+
+Searching 12 files for "modeDescriptions" (regex)
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+   60: <!-- <script src="../ggDNAmatrixData/modeDescriptions.js"></script> -->
+
+1 match in 1 file
+
+
+Searching 12 files for "add / edit dna match info" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 2181:   let theInnerHTML = "<TR><TD colspan=4><H2>Add / Edit DNA match info between Testers</H2></TD></TR>";
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 5440:   let theInnerHTML = "<TR><TD colspan=4><H2>Add / Edit DNA match info between Testers</H2></TD></TR>";
+
+2 matches across 2 files
+
+
+Searching 12 files for "show places for living people" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 1638:     "<input type=checkbox name=showCheckBoxes id=showCheckPlaces "+ (placesSetting == "show" || placesSetting =="" ? "checked":"") +">Show Places for Living people<br>" ;
+ 2844:     "<input type=checkbox name=showCheckBoxes id=showCheckPlaces >Show Places for Living people<br>" ;
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  470: 				        <br/><label><input type=checkBox id=privacyCheckbox7 name=privacySettingPlaces value='showPlaces' checked onclick='updatePrivacySetting(6,false);'  >Show Places for Living people  </label>
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 3873:     "<input type=checkbox name=showCheckBoxes id=showCheckPlaces "+ (placesSetting == "show" || placesSetting =="" ? "checked":"") +">Show Places for Living people<br>" ;
+ 6102:     "<input type=checkbox name=showCheckBoxes id=showCheckPlaces >Show Places for Living people<br>" ;
+
+5 matches across 3 files
+
+
+Searching 12 files for "draggable" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  296:   // $("#popupDIV").draggable();
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  581: 	<div id="mydiv" draggable="true" style="display: none; position: fixed; left: 20px; background-color: rgb(249, 249, 249); min-width:270px; border: 4px solid darkgreen; border-radius: 15px; padding: 15px; z-index: 100000;" class="ui-draggable ui-draggable-handle popup pop-up">
+  614: 	<div id="matchesDIV" draggable="true" style="display: none; position: fixed; left: 20px; background-color: rgb(249, 249, 249); border: 4px solid darkgreen; border-radius: 15px; padding: 15px; z-index: 100000;" class="ui-draggable ui-draggable-handle popup pop-up">
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 7333:   // $("#popupDIV").draggable();
+
+8 matches across 3 files
+
+
+Searching 12 files for "ion dragElement" (regex)
+
+0 matches
+
+Searching 13 files for "positionBlocks" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAsettings.js:
+   44:       positionBlocks();
+   78:   //     positionBlocks();
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+  198: // function positionBlocks (for WikiTree)
+ 7392:       positionBlocks();
+
+4 matches across 2 files
+
+
+Searching 13 files for "updatePrivacySetting" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 1390:                 "<input type=radio id=newMatrixPrivacyRadio2 name=privacySettingDefaultLiving value='FN'  onclick='updatePrivacySetting(1, false);' >Living people: First Names only  " + 
+ 1391:                 "<br/><input type=radio id=newMatrixPrivacyRadio3 name=privacySettingDefaultLiving value='LN'  onclick='updatePrivacySetting(2, false);' >Living people: Last Names only  " + 
+ 1392:                 "<br/><input type=radio id=newMatrixPrivacyRadio4 name=privacySettingDefaultLiving value='ABC'  onclick='updatePrivacySetting(3, false);' >Living people: Initials only  " + 
+ 1393:                 "<br/><input type=radio id=newMatrixPrivacyRadio5 name=privacySettingDefaultLiving value='Living'  onclick='updatePrivacySetting(4, false);' >Living people: 'Living'  "  
+ 1454:                 "<input type=radio id=newMatrixPrivacyRadio2 name=privacySettingDefaultLiving value='FN'  onclick='updatePrivacySetting(1, false);' "+ (currentMatrix.settings.living == "FN" ? "checked":"") +">Living people: First Names only  " + 
+ 1455:                 "<br/><input type=radio id=newMatrixPrivacyRadio3 name=privacySettingDefaultLiving value='LN'  onclick='updatePrivacySetting(2, false);' "+ (currentMatrix.settings.living == "LN" ? "checked":"") +">Living people: Last Names only  " + 
+ 1456:                 "<br/><input type=radio id=newMatrixPrivacyRadio4 name=privacySettingDefaultLiving value='ABC'  onclick='updatePrivacySetting(3, false);' "+ (currentMatrix.settings.living == "ABC" ? "checked":"") +">Living people: Initials only  " + 
+ 1457:                 "<br/><input type=radio id=newMatrixPrivacyRadio5 name=privacySettingDefaultLiving value='Living'  onclick='updatePrivacySetting(4, false);' "+ (currentMatrix.settings.living == "Living" ? "checked":"") +">Living people: 'Living'  "  
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAsettings.js:
+   19: function updatePrivacySetting(num , doNow = true, whichNum=0) {
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  471: 				        		 <P align=left><label><input type=radio id=privacyRadio1 name=privacySettingLiving value=0 checked onclick='updatePrivacySetting(0, false);' >Display all Names </label><br/>
+  472: 				        <br/><label><input type=radio id=privacyRadio2 name=privacySettingLiving value='FN'  onclick='updatePrivacySetting(1, false);' >Living people: First Names only  </label>
+  473: 				        <br/><label><input type=radio id=privacyRadio3 name=privacySettingLiving value='LN'  onclick='updatePrivacySetting(2, false);' >Living people: Last Names only  </label>
+  474: 				        <br/><label><input type=radio id=privacyRadio4 name=privacySettingLiving value='ABC'  onclick='updatePrivacySetting(3, false);' >Living people: Initials only  </label>
+  475: 				        <br/><label><input type=radio id=privacyRadio5 name=privacySettingLiving value='Living'  onclick='updatePrivacySetting(4, false);' >Living people: 'Living'  </label>
+  477: 				        <br/><label><input type=checkBox id=privacyCheckbox6 name=privacySettingDates value='showDates' checked onclick='updatePrivacySetting(5,false);'  >Show Dates for Living people  </label>
+  478: 				        <br/><label><input type=checkBox id=privacyCheckbox7 name=privacySettingPlaces value='showPlaces' checked onclick='updatePrivacySetting(6,false);'  >Show Places for Living people  </label>
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 3483:                 "<input type=radio id=newMatrixPrivacyRadio2 name=privacySettingDefaultLiving value='FN'  onclick='updatePrivacySetting(1, false);' >Living people: First Names only  " + 
+ 3484:                 "<br/><input type=radio id=newMatrixPrivacyRadio3 name=privacySettingDefaultLiving value='LN'  onclick='updatePrivacySetting(2, false);' >Living people: Last Names only  " + 
+ 3485:                 "<br/><input type=radio id=newMatrixPrivacyRadio4 name=privacySettingDefaultLiving value='ABC'  onclick='updatePrivacySetting(3, false);' >Living people: Initials only  " + 
+ 3486:                 "<br/><input type=radio id=newMatrixPrivacyRadio5 name=privacySettingDefaultLiving value='Living'  onclick='updatePrivacySetting(4, false);' >Living people: 'Living'  "  
+ 3547:                 "<input type=radio id=newMatrixPrivacyRadio2 name=privacySettingDefaultLiving value='FN'  onclick='updatePrivacySetting(1, false);' "+ (currentMatrix.settings.living == "FN" ? "checked":"") +">Living people: First Names only  " + 
+ 3548:                 "<br/><input type=radio id=newMatrixPrivacyRadio3 name=privacySettingDefaultLiving value='LN'  onclick='updatePrivacySetting(2, false);' "+ (currentMatrix.settings.living == "LN" ? "checked":"") +">Living people: Last Names only  " + 
+ 3549:                 "<br/><input type=radio id=newMatrixPrivacyRadio4 name=privacySettingDefaultLiving value='ABC'  onclick='updatePrivacySetting(3, false);' "+ (currentMatrix.settings.living == "ABC" ? "checked":"") +">Living people: Initials only  " + 
+ 3550:                 "<br/><input type=radio id=newMatrixPrivacyRadio5 name=privacySettingDefaultLiving value='Living'  onclick='updatePrivacySetting(4, false);' "+ (currentMatrix.settings.living == "Living" ? "checked":"") +">Living people: 'Living'  "  
+ 7367: function updatePrivacySetting(num , doNow = true, whichNum=0) {
+
+<untitled 2056> (isUp):
+   92: updatePrivacySetting
+
+26 matches across 5 files
+
+
+Searching 13 files for "getpeople" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  255:   let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+  464:   // let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 1775:     let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 1798:     let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 1810:   let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 2537:     let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  151:         loadInfoFromWikiTree('getPeople',thisTester.testerWTID,  'ancestors');
+  414:   let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+  553:   let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+  692:   // let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 1143:   let theAncestors = await loadInfoFromWikiTree( 'getPeople', theWTID,  'ancestors4NonWT');
+ 1239:   let theAncestors = await loadInfoFromWikiTree( 'getPeople', theWTID,  'ancestors4NonWT');
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  146: 			url = `https://api.wikitree.com/api.php?action=getPeople&resolveRedirect=1&fields=Id,Name,RealName,LastNameAtBirth,Derived.BirthNamePrivate,Derived.ShortName,LastNameCurrent,Derived.LongNamePrivate&keys=` + WTID;// wikitree.session.user_id;
+  198: 		async function loadInfoFromWikiTree(action = 'getPeople', keys = "Clarke-11007", requestType = 'person') {
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+  187: // AUGUST 2023 --> change API calls from a series of getDescendants to just TWO getPeople calls - one to go UP the tree (ancestors:), 
+  188: // and most importantly, and affecting this file in particular, replace the multitude of getDescendant calls to a single getPeople, with repeated calls if the # returned is 1000, starting at 1001, and so on ...
+ 2998:         loadInfoFromWikiTree('getPeople',thisTester.testerWTID,  'ancestors');
+ 4127:     let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 4150:     let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 4162:   let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 4367:   let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 4576:   let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 4715:   let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 4854:   // let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 4990:   // let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 5983:     let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 6493:   let theAncestors = await loadInfoFromWikiTree( 'getPeople', theWTID,  'ancestors4NonWT');
+ 6589:   let theAncestors = await loadInfoFromWikiTree( 'getPeople', theWTID,  'ancestors4NonWT');
+ 7517: //   var RelativesOfCentralPersonsNeeded = "getPeopleAncestors";
+
+29 matches across 5 files
+
+
+Searching 13 files for "getDisplayName" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAdrawing.js:
+   67:   let displayNameObject = getDisplayName(thePerson,theStyle, personWidth);
+
+1 match in 1 file
+
+
+Searching 13 files for "living:" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  186:         "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Living:</TH><TD><input type=radio name=OtherLiving id=IsOtherLiving value=W " + (ancRec.ancestorIsLiving == "1" ? "checked":"") + ">YES - still living <input type=radio name=OtherLiving id=IsOtherDead value=O " + (ancRec.ancestorIsLiving == "0" ? "checked":"") + ">NO - ancestor is now deceased</TD></TR>" +
+  407:   theInnerHTML += "<TR><TD align=right><B>Is Living:</B></TD><TD>" + isLiving + "</TD></TR>";
+  507:   theInnerHTML += "<TR><TD align=right><B>Is Living:</B></TD><TD>" + isLiving + "</TD></TR>";
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  478:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Living:</TH><TD><label id=IsOtherLivingLabel><input type=radio name=OtherLiving id=IsOtherLiving value=W checked>YES - still living</label> <label id=IsOtherDeadLabel><input type=radio name=OtherLiving id=IsOtherDead value=O>NO - tester is now deceased</label></TD></TR>" +
+  629:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Living:</TH><TD><input type=radio name=OtherLiving id=IsOtherLiving value=W >YES - still living <input type=radio name=OtherLiving id=IsOtherDead value=O checked>NO - ancestor is now deceased</TD></TR>" +
+ 1252:         "settings=living:" + currentMatrix.privacyLiving + "|dates:0|places:0", 
+ 1328:         "settings=living:" + currentMatrix.privacyLiving + "|dates:0|places:0",         
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  498:   theInnerHTML += "<TR><TD align=right><B>Is Living:</B></TD><TD>" + isLiving + "</TD></TR>";
+  637:   theInnerHTML += "<TR><TD align=right><B>Is Living:</B></TD><TD>" + isLiving + "</TD></TR>";
+  778:   theInnerHTML += "<TR><TD align=right><B>Is Living:</B></TD><TD>" + isLiving + "</TD></TR>";
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 3345:         "settings=living:" + currentMatrix.privacyLiving + "|dates:0|places:0", 
+ 3421:         "settings=living:" + currentMatrix.privacyLiving + "|dates:0|places:0",         
+ 3948:         "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Living:</TH><TD><input type=radio name=OtherLiving id=IsOtherLiving value=W " + (ancRec.ancestorIsLiving == "1" ? "checked":"") + ">YES - still living <input type=radio name=OtherLiving id=IsOtherDead value=O " + (ancRec.ancestorIsLiving == "0" ? "checked":"") + ">NO - ancestor is now deceased</TD></TR>" +
+ 4519:   theInnerHTML += "<TR><TD align=right><B>Is Living:</B></TD><TD>" + isLiving + "</TD></TR>";
+ 4660:   theInnerHTML += "<TR><TD align=right><B>Is Living:</B></TD><TD>" + isLiving + "</TD></TR>";
+ 4799:   theInnerHTML += "<TR><TD align=right><B>Is Living:</B></TD><TD>" + isLiving + "</TD></TR>";
+ 4940:   theInnerHTML += "<TR><TD align=right><B>Is Living:</B></TD><TD>" + isLiving + "</TD></TR>";
+ 5033:   theInnerHTML += "<TR><TD align=right><B>Is Living:</B></TD><TD>" + isLiving + "</TD></TR>";
+ 6922:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Living:</TH><TD><label id=IsOtherLivingLabel><input type=radio name=OtherLiving id=IsOtherLiving value=W checked>YES - still living</label> <label id=IsOtherDeadLabel><input type=radio name=OtherLiving id=IsOtherDead value=O>NO - tester is now deceased</label></TD></TR>" +
+ 7087:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Living:</TH><TD><input type=radio name=OtherLiving id=IsOtherLiving value=W >YES - still living <input type=radio name=OtherLiving id=IsOtherDead value=O checked>NO - ancestor is now deceased</TD></TR>" +
+ 7960:               IsLiving: "N" , 
+
+21 matches across 4 files
+
+
+Searching 13 files for "currentMatrix.name" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  426:      contentHTML = "Currently loaded Genetic Genealogy DNA Matrix ... <BR/><H1 align=center>" + currentMatrix.name +"<SPAN style='font-size:18px'><BR/><I>(a.k.a. <B>" + currentMatrix.shortName + "</B>)</I></SPAN>" + "</H1>" + 
+ 1014:   currentMatrix.name = TheMatrixesList.matrixList[i].matrixName; //"William Douglass patrilineal line GG DNA Matrix";
+ 1214:   currentMatrix.name = /*encodeURI*/( document.getElementById("newMatrixFullName").value) ;//.replace(/'/g, "%27"); // "Greg's Matrilineal line following mtDNA back to France";
+ 1245:         "name=" + currentMatrix.name, 
+ 1278:   currentMatrix.name = /*decodeURI*/(currentMatrix.name);
+ 1288:   currentMatrix.name = /*encodeURI*/( document.getElementById("newMatrixFullName").value) ;//.replace(/'/g, "%27"); // "Greg's Matrilineal line following mtDNA back to France";
+ 1324:         "name=" + currentMatrix.name, 
+ 1353:   // currentMatrix.name = /*decodeURI*/(currentMatrix.name);
+ 1370:   // currentMatrix.name = document.getElementById("newMatrixFullName").value; // "Greg's Matrilineal line following mtDNA back to France";
+ 1434:   // currentMatrix.name = document.getElementById("newMatrixFullName").value; // "Greg's Matrilineal line following mtDNA back to France";
+ 1443:             "<TR><TH style='padding:10px;'> Full Name of DNA Matrix:</TH><TD> <input id=newMatrixFullName style='padding:5px;' type=text size=50 value=\""+currentMatrix.name+"\">   "  +"</TD></TR>" + 
+ 1498:   currentMatrix.name = "";
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAdrawing.js:
+ 1164:       document.getElementById("AllConnectionsH2").innerHTML = "The Genetic Genealogy DNA Matrix for<BR><B>" + currentMatrix.name + "</B>";
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 1437:       document.getElementById("AllConnectionsH2").innerHTML = "The Genetic Genealogy DNA Matrix for<BR><B>" + currentMatrix.name + "</B>";
+ 2883:   currentMatrix.name = TheMatrixesList.matrixList[i].matrixName; //"William Douglass patrilineal line GG DNA Matrix";
+ 3307:   currentMatrix.name = /*encodeURI*/( document.getElementById("newMatrixFullName").value) ;//.replace(/'/g, "%27"); // "Greg's Matrilineal line following mtDNA back to France";
+ 3338:         "name=" + currentMatrix.name, 
+ 3371:   currentMatrix.name = /*decodeURI*/(currentMatrix.name);
+ 3381:   currentMatrix.name = /*encodeURI*/( document.getElementById("newMatrixFullName").value) ;//.replace(/'/g, "%27"); // "Greg's Matrilineal line following mtDNA back to France";
+ 3417:         "name=" + currentMatrix.name, 
+ 3446:   // currentMatrix.name = /*decodeURI*/(currentMatrix.name);
+ 3463:   // currentMatrix.name = document.getElementById("newMatrixFullName").value; // "Greg's Matrilineal line following mtDNA back to France";
+ 3527:   // currentMatrix.name = document.getElementById("newMatrixFullName").value; // "Greg's Matrilineal line following mtDNA back to France";
+ 3536:             "<TR><TH style='padding:10px;'> Full Name of DNA Matrix:</TH><TD> <input id=newMatrixFullName style='padding:5px;' type=text size=50 value=\""+currentMatrix.name+"\">   "  +"</TD></TR>" + 
+ 3591:   currentMatrix.name = "";
+ 6870:      contentHTML = "Currently loaded Genetic Genealogy DNA Matrix ... <BR/><H1 align=center>" + currentMatrix.name +"<SPAN style='font-size:18px'><BR/><I>(a.k.a. <B>" + currentMatrix.shortName + "</B>)</I></SPAN>" + "</H1>" + 
+
+30 matches across 3 files
+
+
+Searching 13 files for "LastNamePrivate" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAdrawing.js:
+   21: 		if (!thePerson.LastNamePrivate) {
+   22: 			thePerson.LastNamePrivate = thePerson.Name;
+
+2 matches in 1 file
+
+
+Searching 13 files for "fullpedigr" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  145: //     FullPedigree : { nameFormat:"ABC" , showDates:false, numGens:3, directionFormat:"NWNE"}, 
+  557:       //currentSettings = { FullPedigree : { nameFormat:"ABC" , showDates:false, numGens:3, directionFormat:"NWNE"}};
+  559:       contentHTML = "<table border=0 align=center><TR><TH colspan=2 align=center><H2 id=FullPedigreeNameH2>* DEMO IMAGE BELOW *</H2></TH></TR>" + 
+  560:         "<TR><TH colspan=2 align=center><SELECT onchange='reDrawFullPedigree(0);' id=FullPedigreeSELECT><option value=''>Click here to choose DNA Tester for Pedigree Viewing ...... ";
+  574:         "<label><input type=radio name=nameFormat id=nameFormatCheckboxABC onchange='reDrawFullPedigree(0);' value='ABC' " + (currentSettings.FullPedigree.nameFormat == "ABC" ? "checked" : "" ) + ">ABC "  + "</label>" +
+  575:           "<label><input type=radio name=nameFormat id=nameFormatCheckboxFirst onchange='reDrawFullPedigree(0);' value='First'" + (currentSettings.FullPedigree.nameFormat == "First" ? "checked" : "" ) + ">First "  + "</label>" +
+  576:           "<label><input type=radio name=nameFormat id=nameFormatCheckboxLast onchange='reDrawFullPedigree(0);' value='Last'" + (currentSettings.FullPedigree.nameFormat == "Last" ? "checked" : "" ) + ">Last "  + "</label>" +
+  577:           "<label><input type=radio name=nameFormat id=nameFormatCheckboxFull onchange='reDrawFullPedigree(0);' value='Full'" + (currentSettings.FullPedigree.nameFormat == "Full" ? "checked" : "" ) + ">Full "  + "</label>" +
+  579:           "<label><input type=checkbox name=showDatesCheckbox id=showDatesCheckbox onchange='reDrawFullPedigree(0);' " + (currentSettings.FullPedigree.showDates == true ? "checked" : "" ) + " >Dates "  + "</label>" +
+  582:           "<a title='Decrease # of generations displayed' onclick='reDrawFullPedigree(-1);'><svg width='18' height='14'><polyline points='0,0 18,0 9,14 0,0' fill='blue' stroke='blue'></polyline><polyline points='5,7 13,7' fill='none' stroke='white' stroke-width='2'></polyline></svg></a> [ <span id='numGensInBBar'>" + currentSettings.FullPedigree.numGens + "</span> generations ] <a title='Increase # of generations displayed' onclick='reDrawFullPedigree(1);'><svg width='18' height='14'><polyline points='0,14 18,14 9,0 0,14' fill='red' stroke='red'></polyline><polyline points='5,8 13,8' fill='none' stroke='white' stroke-width='2'></polyline> <polyline points='9,3 9,13' fill='none' stroke='white' stroke-width='2'></polyline> </svg></a> " +
+  585:           "<label><input type=radio name=directionFormat id=nameFormatCheckboxNWNE onchange='reDrawFullPedigree(0);' value='NWNE' " + (currentSettings.FullPedigree.directionFormat == "NWNE" ? "checked" : "" ) + ">&nwarr;&nearr; &nbsp;&nbsp; " + "</label>" +
+  586:           "<label><input type=radio name=directionFormat id=nameFormatCheckboxUpNE onchange='reDrawFullPedigree(0);' value='UpNE' " + (currentSettings.FullPedigree.directionFormat == "UpNE" ? "checked" : "" ) + ">&uarr;&nearr; &nbsp;&nbsp; " + "</label>" +
+  587:           "<label><input type=radio name=directionFormat id=nameFormatCheckboxNWUp onchange='reDrawFullPedigree(0);' value='NWUp' " + (currentSettings.FullPedigree.directionFormat == "NWUp" ? "checked" : "" ) + ">&nwarr;&uarr;"  + "</label>" +
+  740:   let toggleFunctions = ["",addTester,subTester,reDrawFullPedigree, reDrawSelectPedigree, addAncestor,subAncestor, drawAllConnections, reDrawSelectDescendants, addDNAmatch, drawAllConnectionsWithTesterInnerLinks];
+ 1084:   currentSettings = { FullPedigree : { nameFormat:"ABC" , showDates:false, numGens:3, directionFormat:"NWNE"},  SelectedPedigree:{directionFormat:"bottom"},SwapOrders :  {4 : {bottom:[]} , 7:{top:[], bottom:[]}, 10:{top:[], bottom:[]} }};
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAdrawing.js:
+  549: function drawFullPedigree( testerNum , numGens, maxWidth) {
+  550:   let fullPedigreeSVG = "";
+  551:   let fullPedigreeLinesSVG = "";
+  559:   currentSettings.FullPedigree.numGens = numGens;
+  560:   currentSettings.FullPedigree.showDates = showDates;
+  569:   currentSettings.FullPedigree.nameFormat = theStyle;
+  578:   currentSettings.FullPedigree.directionFormat = theDirection;
+  608:         fullPedigreeSVG += createPersonForSVG(thePerson, theX, theY, i , theStyle, showDates) ;
+  617:       fullPedigreeLinesSVG += '<polyline points="'+ ahnenPositions[i].x + "," + ahnenPositions[i].y + " " + ahnenPositions[2*i].x + "," + ahnenPositions[2*i].y +'" fill="blue" stroke="blue"></polyline>';
+  620:       fullPedigreeLinesSVG += '<polyline points="'+ ahnenPositions[i].x + "," + ahnenPositions[i].y + " " + ahnenPositions[2*i + 1].x + "," + ahnenPositions[2*i + 1].y +'" fill="red" stroke="red"></polyline>';
+  624:   document.getElementById("mainDisplaySVG").innerHTML = fullPedigreeLinesSVG + fullPedigreeSVG;
+  630:   let fullPedigreeSVG = "";
+  631:   let fullPedigreeLinesSVG = "";
+  775:   let fullPedigreeSVG = "";
+  776:   let fullPedigreeLinesSVG = "";
+  905:   let fullPedigreeSVG = "";
+  906:   let fullPedigreeLinesSVG = "";
+ 1187:     let fullPedigreeSVG = "";
+ 1188:     let fullPedigreeLinesSVG = "";
+ 1189:     let fullPedigreeLabelsSVG= "";
+ 1464:         fullPedigreeSVG += createPersonForSVG(thePerson, theX, theY, i , theStyle, showDates, personType) ;
+ 1477:            fullPedigreeSVG += "<foreignObject width=36 height=25 x=" + (personWidth/2 - 18 + (theLastX + theX)/2) + " y=" + theYforSwapBtn +">" + addSpecialButton( "swap", "swapTopPeeps",  i ) + "</foreignObject>";
+ 1491:       fullPedigreeLinesSVG += '<polyline points="'+ personPositions[connectorParts[0]].x + "," + personPositions[connectorParts[0]].y + " " + personPositions[connectorParts[1]].x + "," + personPositions[connectorParts[1]].y +'" fill="green" stroke="green"></polyline>';
+ 1585:           // fullPedigreeSVG += createPersonForSVG(thePerson, theX, blobY + TesterDY , b , "SpaceBRs", false, "tester") ;
+ 1589:           fullPedigreeSVG += createPersonForSVG(thePerson, theX, blobY   , b , "SpaceBRs", false, "tester") ;
+ 1597:         //   fullPedigreeSVG += createPersonForSVG(thePerson, theX + TesterDX, blobY + TesterDY, b , "SpaceBRs", false, personType) ;
+ 1756:       fullPedigreeLinesSVG += '<polyline points="'+ personPositions[tester1ID].x + "," + personPositions[tester1ID].y + " " + personPositions[tester2ID].x + "," + personPositions[tester2ID].y + '" fill="' + lineColour + '" stroke="' + lineColour + '" stroke-width=' + thisPairsMatchesInfo.lineWidth + '></polyline>';
+ 1762:           fullPedigreeLabelsSVG += thisPairsMatchesInfo.matchSVG;
+ 1784:                 fullPedigreeLabelsSVG += thisChildPairsMatchesInfo.matchSVG;
+ 1806:                 fullPedigreeLabelsSVG += thisChildPairsMatchesInfo.matchSVG;
+ 1876:           fullPedigreeSVG += createPersonForSVG(theChildPerson, personPositions[theChildID].x - personWidth/2, personPositions[theChildID].y , 1 , "SpaceBRs", false, "tester") ;
+ 1883:             fullPedigreeLabelsSVG += thisParentChildPairMatchInfo.matchSVG;
+ 1884:             fullPedigreeLinesSVG += '<polyline id=blueLine'+theParentID + 'to' + theChildID + ' points="'+ (personPositions[thisIpersonID].x  - personWidth/2 + 1) + "," + personPositions[thisIpersonID].y + " " + (personPositions[theChildID].x  - personWidth/2 + 1) + "," + personPositions[theChildID].y + '" fill="' + "blu... <skipped 105 characters> ...
+ 1960:               fullPedigreeLabelsSVG += thisChildsPairsMatchesInfo.matchSVG;
+ 1965:               // fullPedigreeLinesSVG += '<polyline points="'+ (personPositions[thisIpersonID].x + personWidth/2 - spacerXbetweenTesterDropLines * (j - i) )+ "," + (personPositions[testerOrder[i - 1]].y ) + " " +
+ 1968:              fullPedigreeLinesSVG += '<polyline id=connectingLine'+theChildID + 'to' + thisNextPersonJ + ' points="'+ (personPositions[theChildID].x + personWidth/2 - spacerXbetweenTesterDropLines * (j - i) )+ "," + (personPositions[theChildID].y ) + " " +
+ 1987:               fullPedigreeLabelsSVG += thisChildsPairsMatchesInfo.matchSVG;
+ 1988:               fullPedigreeLinesSVG += '<polyline id=connectingLine'+theChildID + 'to' + thisNextPersonJ + ' points="'+ (personPositions[theChildID].x + personWidth/2 - spacerXbetweenTesterDropLines * (j - i) ) + "," + (personPositions[theChildID].y ) + " " +
+ 2014:             fullPedigreeLinesSVG += '<polyline id=connectingLine' + thisIpersonID + 'to' + thisNextPersonJ + ' points="'+ (personPositions[thisIpersonID].x + personWidth/2 - spacerXbetweenTesterDropLines * (j - i) )+ "," + (personPositions[thisIpersonID].y ) + " " +
+ 2018:             fullPedigreeLabelsSVG += thisPairsMatchesInfo.matchSVG;
+ 2059:                 fullPedigreeLinesSVG += '<polyline points="'+ (personPositions[thisIpersonID].x + personWidth/2 - spacerXbetweenTesterDropLines * (j - i) )+ "," + (personPositions[thisIpersonID].y ) + " " +
+ 2063:                 fullPedigreeLabelsSVG += thisPairsMatchesInfo.matchSVG;
+ 2095:   document.getElementById("mainDisplaySVG").innerHTML = fullPedigreeLinesSVG + fullPedigreeSVG + fullPedigreeLabelsSVG;
+ 2128: function reDrawFullPedigree (dGenerations2Show) {
+ 2153:   let testerVal = document.getElementById("FullPedigreeSELECT").value;
+ 2154:   console.log("Here inside reDrawFullPedigree", {testerVal});
+ 2157:     document.getElementById("FullPedigreeNameH2").innerText = "* DEMO IMAGE BELOW *";
+ 2169:     console.log("Later inside reDrawFullPedigree", {theTester});
+ 2170:     document.getElementById("FullPedigreeNameH2").innerText = "Full Pedigree of " + theTester.testerName;
+ 2201:     console.log("Going to drawFullPedigree",{testerVal});
+ 2202:     drawFullPedigree(testerVal, currNumGens, maxWidth);
+ 2204:   // numGensInBBar FullPedigreeNameH2 FullPedigreeSELECT
+ 2262:   // numGensInBBar FullPedigreeNameH2 FullPedigreeSELECT
+ 2318:   // numGensInBBar FullPedigreeNameH2 FullPedigreeSELECT
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAglobals.js:
+  104:     FullPedigree : { nameFormat:"Full" , showDates:false, numGens:3, directionFormat:"NWNE"}, 
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+  106: //     FullPedigree : { nameFormat:"ABC" , showDates:false, numGens:3, directionFormat:"NWNE"}, 
+  808: function drawFullPedigree( testerNum , numGens, maxWidth) {
+  809:   let fullPedigreeSVG = "";
+  810:   let fullPedigreeLinesSVG = "";
+  818:   currentSettings.FullPedigree.numGens = numGens;
+  819:   currentSettings.FullPedigree.showDates = showDates;
+  828:   currentSettings.FullPedigree.nameFormat = theStyle;
+  837:   currentSettings.FullPedigree.directionFormat = theDirection;
+  867:         fullPedigreeSVG += createPersonForSVG(thePerson, theX, theY, i , theStyle, showDates) ;
+  876:       fullPedigreeLinesSVG += '<polyline points="'+ ahnenPositions[i].x + "," + ahnenPositions[i].y + " " + ahnenPositions[2*i].x + "," + ahnenPositions[2*i].y +'" fill="blue" stroke="blue"></polyline>';
+  879:       fullPedigreeLinesSVG += '<polyline points="'+ ahnenPositions[i].x + "," + ahnenPositions[i].y + " " + ahnenPositions[2*i + 1].x + "," + ahnenPositions[2*i + 1].y +'" fill="red" stroke="red"></polyline>';
+  883:   document.getElementById("mainDisplaySVG").innerHTML = fullPedigreeLinesSVG + fullPedigreeSVG;
+  889:   let fullPedigreeSVG = "";
+  890:   let fullPedigreeLinesSVG = "";
+ 1034:   let fullPedigreeSVG = "";
+ 1035:   let fullPedigreeLinesSVG = "";
+ 1164:   let fullPedigreeSVG = "";
+ 1165:   let fullPedigreeLinesSVG = "";
+ 1446:     let fullPedigreeSVG = "";
+ 1447:     let fullPedigreeLinesSVG = "";
+ 1448:     let fullPedigreeLabelsSVG= "";
+ 1719:         fullPedigreeSVG += createPersonForSVG(thePerson, theX, theY, i , theStyle, showDates, personType) ;
+ 1732:            fullPedigreeSVG += "<foreignObject width=36 height=25 x=" + (personWidth/2 - 18 + (theLastX + theX)/2) + " y=" + theYforSwapBtn +">" + addSpecialButton( "swap", "swapTopPeeps",  i ) + "</foreignObject>";
+ 1746:       fullPedigreeLinesSVG += '<polyline points="'+ personPositions[connectorParts[0]].x + "," + personPositions[connectorParts[0]].y + " " + personPositions[connectorParts[1]].x + "," + personPositions[connectorParts[1]].y +'" fill="green" stroke="green"></polyline>';
+ 1840:           // fullPedigreeSVG += createPersonForSVG(thePerson, theX, blobY + TesterDY , b , "SpaceBRs", false, "tester") ;
+ 1844:           fullPedigreeSVG += createPersonForSVG(thePerson, theX, blobY   , b , "SpaceBRs", false, "tester") ;
+ 1852:         //   fullPedigreeSVG += createPersonForSVG(thePerson, theX + TesterDX, blobY + TesterDY, b , "SpaceBRs", false, personType) ;
+ 2011:       fullPedigreeLinesSVG += '<polyline points="'+ personPositions[tester1ID].x + "," + personPositions[tester1ID].y + " " + personPositions[tester2ID].x + "," + personPositions[tester2ID].y + '" fill="' + lineColour + '" stroke="' + lineColour + '" stroke-width=' + thisPairsMatchesInfo.lineWidth + '></polyline>';
+ 2017:           fullPedigreeLabelsSVG += thisPairsMatchesInfo.matchSVG;
+ 2039:                 fullPedigreeLabelsSVG += thisChildPairsMatchesInfo.matchSVG;
+ 2061:                 fullPedigreeLabelsSVG += thisChildPairsMatchesInfo.matchSVG;
+ 2131:           fullPedigreeSVG += createPersonForSVG(theChildPerson, personPositions[theChildID].x - personWidth/2, personPositions[theChildID].y , 1 , "SpaceBRs", false, "tester") ;
+ 2138:             fullPedigreeLabelsSVG += thisParentChildPairMatchInfo.matchSVG;
+ 2139:             fullPedigreeLinesSVG += '<polyline id=blueLine'+theParentID + 'to' + theChildID + ' points="'+ (personPositions[thisIpersonID].x  - personWidth/2 + 1) + "," + personPositions[thisIpersonID].y + " " + (personPositions[theChildID].x  - personWidth/2 + 1) + "," + personPositions[theChildID].y + '" fill="' + "blu... <skipped 105 characters> ...
+ 2215:               fullPedigreeLabelsSVG += thisChildsPairsMatchesInfo.matchSVG;
+ 2220:               // fullPedigreeLinesSVG += '<polyline points="'+ (personPositions[thisIpersonID].x + personWidth/2 - spacerXbetweenTesterDropLines * (j - i) )+ "," + (personPositions[testerOrder[i - 1]].y ) + " " +
+ 2223:              fullPedigreeLinesSVG += '<polyline id=connectingLine'+theChildID + 'to' + thisNextPersonJ + ' points="'+ (personPositions[theChildID].x + personWidth/2 - spacerXbetweenTesterDropLines * (j - i) )+ "," + (personPositions[theChildID].y ) + " " +
+ 2242:               fullPedigreeLabelsSVG += thisChildsPairsMatchesInfo.matchSVG;
+ 2243:               fullPedigreeLinesSVG += '<polyline id=connectingLine'+theChildID + 'to' + thisNextPersonJ + ' points="'+ (personPositions[theChildID].x + personWidth/2 - spacerXbetweenTesterDropLines * (j - i) ) + "," + (personPositions[theChildID].y ) + " " +
+ 2269:             fullPedigreeLinesSVG += '<polyline id=connectingLine' + thisIpersonID + 'to' + thisNextPersonJ + ' points="'+ (personPositions[thisIpersonID].x + personWidth/2 - spacerXbetweenTesterDropLines * (j - i) )+ "," + (personPositions[thisIpersonID].y ) + " " +
+ 2273:             fullPedigreeLabelsSVG += thisPairsMatchesInfo.matchSVG;
+ 2314:                 fullPedigreeLinesSVG += '<polyline points="'+ (personPositions[thisIpersonID].x + personWidth/2 - spacerXbetweenTesterDropLines * (j - i) )+ "," + (personPositions[thisIpersonID].y ) + " " +
+ 2318:                 fullPedigreeLabelsSVG += thisPairsMatchesInfo.matchSVG;
+ 2350:   document.getElementById("mainDisplaySVG").innerHTML = fullPedigreeLinesSVG + fullPedigreeSVG + fullPedigreeLabelsSVG;
+ 2673: function reDrawFullPedigree (dGenerations2Show) {
+ 2698:   let testerVal = document.getElementById("FullPedigreeSELECT").value;
+ 2699:   console.log("Here inside reDrawFullPedigree", {testerVal});
+ 2702:     document.getElementById("FullPedigreeNameH2").innerText = "* DEMO IMAGE BELOW *";
+ 2714:     console.log("Later inside reDrawFullPedigree", {theTester});
+ 2715:     document.getElementById("FullPedigreeNameH2").innerText = "Full Pedigree of " + theTester.testerName;
+ 2746:     console.log("Going to drawFullPedigree",{testerVal});
+ 2747:     drawFullPedigree(testerVal, currNumGens, maxWidth);
+ 2749:   // numGensInBBar FullPedigreeNameH2 FullPedigreeSELECT
+ 2807:   // numGensInBBar FullPedigreeNameH2 FullPedigreeSELECT
+ 2863:   // numGensInBBar FullPedigreeNameH2 FullPedigreeSELECT
+ 2953:   currentSettings = { FullPedigree : { nameFormat:"ABC" , showDates:false, numGens:3, directionFormat:"NWNE"},  SelectedPedigree:{directionFormat:"bottom"},SwapOrders :  {4 : {bottom:[]} , 7:{top:[], bottom:[]}, 10:{top:[], bottom:[]} }};
+ 7001:       //currentSettings = { FullPedigree : { nameFormat:"ABC" , showDates:false, numGens:3, directionFormat:"NWNE"}};
+ 7003:       contentHTML = "<table border=0 align=center><TR><TH colspan=2 align=center><H2 id=FullPedigreeNameH2>* DEMO IMAGE BELOW *</H2></TH></TR>" + 
+ 7004:         "<TR><TH colspan=2 align=center><SELECT onchange='reDrawFullPedigree(0);' id=FullPedigreeSELECT><option value=''>Click here to choose DNA Tester for Pedigree Viewing ...... ";
+ 7013:           // "<label><input type=radio name=nameFormat id=nameFormatCheckboxABC onchange='reDrawFullPedigree(0);' value='ABC' " + (currentSettings.FullPedigree.nameFormat == "ABC" ? "checked" : "" ) + ">ABC "  + "</label>" +
+ 7014:           // "<label><input type=radio name=nameFormat id=nameFormatCheckboxFirst onchange='reDrawFullPedigree(0);' value='First'" + (currentSettings.FullPedigree.nameFormat == "First" ? "checked" : "" ) + ">First "  + "</label>" +
+ 7015:           // "<label><input type=radio name=nameFormat id=nameFormatCheckboxLast onchange='reDrawFullPedigree(0);' value='Last'" + (currentSettings.FullPedigree.nameFormat == "Last" ? "checked" : "" ) + ">Last "  + "</label>" +
+ 7016:           // "<label><input type=radio name=nameFormat id=nameFormatCheckboxFull onchange='reDrawFullPedigree(0);' value='Full'" + (currentSettings.FullPedigree.nameFormat == "Full" ? "checked" : "" ) + ">Full "  + "</label>" +
+ 7018:           // "<label><input type=checkbox name=showDatesCheckbox id=showDatesCheckbox onchange='reDrawFullPedigree(0);' " + (currentSettings.FullPedigree.showDates == true ? "checked" : "" ) + " >Dates "  + "</label>" +
+ 7020:           // "<a title='Decrease # of generations displayed' onclick='reDrawFullPedigree(-1);'><svg width='18' height='14'><polyline points='0,0 18,0 9,14 0,0' fill='blue' stroke='blue'></polyline><polyline points='5,7 13,7' fill='none' stroke='white' stroke-width='2'></polyline></svg></a> [ <span id='numGensInBBar'>" + currentSettings.FullPedigree.numGens + "</span> generations ] <a title='Increase # of generations displayed' onclick='reDrawFullPedigree(1);'><svg width='18' height='14'><polyline points='0,14 18,14 9,0 0,14' fill='red' stroke='red'></polyline><polyline points='5,8 13,8' fill='none' stroke='white' stroke-width='2'></polyline> <polyline points='9,3 9,13' fill='none' stroke='white' stroke-width='2'></polyline> </svg></a> " +
+ 7022:           // "<label><input type=radio name=directionFormat id=nameFormatCheckboxNWNE onchange='reDrawFullPedigree(0);' value='NWNE' " + (currentSettings.FullPedigree.directionFormat == "NWNE" ? "checked" : "" ) + ">&nwarr;&nearr; &nbsp;&nbsp; " + "</label>" +
+ 7023:           // "<label><input type=radio name=directionFormat id=nameFormatCheckboxUpNE onchange='reDrawFullPedigree(0);' value='UpNE' " + (currentSettings.FullPedigree.directionFormat == "UpNE" ? "checked" : "" ) + ">&uarr;&nearr; &nbsp;&nbsp; " + "</label>" +
+ 7024:           // "<label><input type=radio name=directionFormat id=nameFormatCheckboxNWUp onchange='reDrawFullPedigree(0);' value='NWUp' " + (currentSettings.FullPedigree.directionFormat == "NWUp" ? "checked" : "" ) + ">&nwarr;&uarr;"  + "</label>" +
+ 7032:         "<label><input type=radio name=nameFormat id=nameFormatCheckboxABC onchange='reDrawFullPedigree(0);' value='ABC' " + (currentSettings.FullPedigree.nameFormat == "ABC" ? "checked" : "" ) + ">ABC "  + "</label>" +
+ 7033:           "<label><input type=radio name=nameFormat id=nameFormatCheckboxFirst onchange='reDrawFullPedigree(0);' value='First'" + (currentSettings.FullPedigree.nameFormat == "First" ? "checked" : "" ) + ">First "  + "</label>" +
+ 7034:           "<label><input type=radio name=nameFormat id=nameFormatCheckboxLast onchange='reDrawFullPedigree(0);' value='Last'" + (currentSettings.FullPedigree.nameFormat == "Last" ? "checked" : "" ) + ">Last "  + "</label>" +
+ 7035:           "<label><input type=radio name=nameFormat id=nameFormatCheckboxFull onchange='reDrawFullPedigree(0);' value='Full'" + (currentSettings.FullPedigree.nameFormat == "Full" ? "checked" : "" ) + ">Full "  + "</label>" +
+ 7037:           "<label><input type=checkbox name=showDatesCheckbox id=showDatesCheckbox onchange='reDrawFullPedigree(0);' " + (currentSettings.FullPedigree.showDates == true ? "checked" : "" ) + " >Dates "  + "</label>" +
+ 7040:           "<a title='Decrease # of generations displayed' onclick='reDrawFullPedigree(-1);'><svg width='18' height='14'><polyline points='0,0 18,0 9,14 0,0' fill='blue' stroke='blue'></polyline><polyline points='5,7 13,7' fill='none' stroke='white' stroke-width='2'></polyline></svg></a> [ <span id='numGensInBBar'>" + currentSettings.FullPedigree.numGens + "</span> generations ] <a title='Increase # of generations displayed' onclick='reDrawFullPedigree(1);'><svg width='18' height='14'><polyline points='0,14 18,14 9,0 0,14' fill='red' stroke='red'></polyline><polyline points='5,8 13,8' fill='none' stroke='white' stroke-width='2'></polyline> <polyline points='9,3 9,13' fill='none' stroke='white' stroke-width='2'></polyline> </svg></a> " +
+ 7043:           "<label><input type=radio name=directionFormat id=nameFormatCheckboxNWNE onchange='reDrawFullPedigree(0);' value='NWNE' " + (currentSettings.FullPedigree.directionFormat == "NWNE" ? "checked" : "" ) + ">&nwarr;&nearr; &nbsp;&nbsp; " + "</label>" +
+ 7044:           "<label><input type=radio name=directionFormat id=nameFormatCheckboxUpNE onchange='reDrawFullPedigree(0);' value='UpNE' " + (currentSettings.FullPedigree.directionFormat == "UpNE" ? "checked" : "" ) + ">&uarr;&nearr; &nbsp;&nbsp; " + "</label>" +
+ 7045:           "<label><input type=radio name=directionFormat id=nameFormatCheckboxNWUp onchange='reDrawFullPedigree(0);' value='NWUp' " + (currentSettings.FullPedigree.directionFormat == "NWUp" ? "checked" : "" ) + ">&nwarr;&uarr;"  + "</label>" +
+ 7208:   let toggleFunctions = ["",addTester,subTester,reDrawFullPedigree, reDrawSelectPedigree, addAncestor,subAncestor, drawAllConnections, reDrawSelectDescendants, addDNAmatch, drawAllConnectionsWithTesterInnerLinks];
+
+<untitled 2056> (isUp):
+   12: drawFullPedigree
+   24: reDrawFullPedigree
+
+194 matches across 5 files
+
+
+Searching 13 files for "fullpedigree.*abc" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  145: //     FullPedigree : { nameFormat:"ABC" , showDates:false, numGens:3, directionFormat:"NWNE"}, 
+  557:       //currentSettings = { FullPedigree : { nameFormat:"ABC" , showDates:false, numGens:3, directionFormat:"NWNE"}};
+  574:         "<label><input type=radio name=nameFormat id=nameFormatCheckboxABC onchange='reDrawFullPedigree(0);' value='ABC' " + (currentSettings.FullPedigree.nameFormat == "ABC" ? "checked" : "" ) + ">ABC "  + "</label>" +
+ 1084:   currentSettings = { FullPedigree : { nameFormat:"ABC" , showDates:false, numGens:3, directionFormat:"NWNE"},  SelectedPedigree:{directionFormat:"bottom"},SwapOrders :  {4 : {bottom:[]} , 7:{top:[], bottom:[]}, 10:{top:[], bottom:[]} }};
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+  106: //     FullPedigree : { nameFormat:"ABC" , showDates:false, numGens:3, directionFormat:"NWNE"}, 
+ 2953:   currentSettings = { FullPedigree : { nameFormat:"ABC" , showDates:false, numGens:3, directionFormat:"NWNE"},  SelectedPedigree:{directionFormat:"bottom"},SwapOrders :  {4 : {bottom:[]} , 7:{top:[], bottom:[]}, 10:{top:[], bottom:[]} }};
+ 7001:       //currentSettings = { FullPedigree : { nameFormat:"ABC" , showDates:false, numGens:3, directionFormat:"NWNE"}};
+ 7013:           // "<label><input type=radio name=nameFormat id=nameFormatCheckboxABC onchange='reDrawFullPedigree(0);' value='ABC' " + (currentSettings.FullPedigree.nameFormat == "ABC" ? "checked" : "" ) + ">ABC "  + "</label>" +
+ 7032:         "<label><input type=radio name=nameFormat id=nameFormatCheckboxABC onchange='reDrawFullPedigree(0);' value='ABC' " + (currentSettings.FullPedigree.nameFormat == "ABC" ? "checked" : "" ) + ">ABC "  + "</label>" +
+
+9 matches across 2 files
+
+
+Searching 13 files for "you need to choose" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+   83:     showWarningMessage("You need to choose a <B>Shared Ancestor to REMOVE</B> from the drop-down list.");
+  558:     showWarningMessage("<B>You need to choose a Gender.</B><BR><I>(Click the appropriate radio button below)</I>");
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 1516:       showWarningMessage("You need to choose a <B>User with Admin Access to REMOVE</B>.");
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  314:       showWarningMessage("You need to choose a <B>DNA Tester to REMOVE</B> from the drop-down list.");
+  849:     showWarningMessage("<B>You need to choose a Gender.</B><BR><I>(Click the appropriate radio button below)</I>");
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 3636:       showWarningMessage("You need to choose a <B>DNA Tester to REMOVE</B> from the drop-down list.");
+ 3688:       showWarningMessage("You need to choose a <B>User with Admin Access to REMOVE</B>.");
+ 3756:     showWarningMessage("You need to choose a <B>Shared Ancestor to REMOVE</B> from the drop-down list.");
+ 5084:     showWarningMessage("<B>You need to choose a Gender.</B><BR><I>(Click the appropriate radio button below)</I>");
+ 5115:     showWarningMessage("<B>You need to choose a Gender.</B><BR><I>(Click the appropriate radio button below)</I>");
+
+10 matches across 4 files
+
+
+Searching 13 files for "updateLinksToSharedAncestors" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+    3: function updateLinksToSharedAncestors(testerNum = -1, ancNum = -1) {
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAdrawing.js:
+  921:   updateLinksToSharedAncestors();
+ 2228:   updateLinksToSharedAncestors();
+ 2285:   updateLinksToSharedAncestors();
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 1162:   updateLinksToSharedAncestors();
+ 2755:   updateLinksToSharedAncestors();
+ 2812:   updateLinksToSharedAncestors();
+ 3127: function updateLinksToSharedAncestors(testerNum = -1, ancNum = -1) {
+
+<untitled 2056> (isUp):
+   32: updateLinksToSharedAncestors
+
+9 matches across 4 files
+
+
+Searching 13 files for "currentMatrix.ancestorCrossReference" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ ggDNAtesters.js:
+  129:   currentMatrix.ancestorCrossReference = {};
+  160:     currentMatrix.ancestorCrossReference[ thisAncestor.ancestorID ] = {i:i, ID:thisAncestor.ancestorID , WTID:thisAncestor.ancestorWTID , WTnum:thisAncestor.ancestorWTNum  };
+  162:       currentMatrix.ancestorCrossReference[ thisAncestor.ancestorWTID ] = {i:i, ID:thisAncestor.ancestorID , WTID:thisAncestor.ancestorWTID , WTnum:thisAncestor.ancestorWTNum  };
+  163:       currentMatrix.ancestorCrossReference[ thisAncestor.ancestorWTNum ] = {i:i, ID:thisAncestor.ancestorID , WTID:thisAncestor.ancestorWTID , WTnum:thisAncestor.ancestorWTNum  };
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+    7: //		* currentMatrix.ancestorCrossReference  (Array)
+  145:   let ancI = currentMatrix.ancestorCrossReference[ancNum].i;
+  212:   let ancI = currentMatrix.ancestorCrossReference[ancNum].i;
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAdrawing.js:
+  471:         } else if (currentMatrix.ancestorCrossReference[theID] ) {
+  473:           let theAncestorI = currentMatrix.ancestorCrossReference[theID].i;
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAlists.js:
+   99:     let ancestorNum = currentMatrix.ancestorCrossReference[popupID].i;
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+  568:         } else if (currentMatrix.ancestorCrossReference[theID] ) {
+  570:           let theAncestorI = currentMatrix.ancestorCrossReference[theID].i;
+ 2976:   currentMatrix.ancestorCrossReference = {};
+ 3007:     currentMatrix.ancestorCrossReference[ thisAncestor.ancestorID ] = {i:i, ID:thisAncestor.ancestorID , WTID:thisAncestor.ancestorWTID , WTnum:thisAncestor.ancestorWTNum  };
+ 3009:       currentMatrix.ancestorCrossReference[ thisAncestor.ancestorWTID ] = {i:i, ID:thisAncestor.ancestorID , WTID:thisAncestor.ancestorWTID , WTnum:thisAncestor.ancestorWTNum  };
+ 3010:       currentMatrix.ancestorCrossReference[ thisAncestor.ancestorWTNum ] = {i:i, ID:thisAncestor.ancestorID , WTID:thisAncestor.ancestorWTID , WTnum:thisAncestor.ancestorWTNum  };
+ 3898:   let ancI = currentMatrix.ancestorCrossReference[ancNum].i;
+ 3965:   let ancI = currentMatrix.ancestorCrossReference[ancNum].i;
+ 5657:     let ancestorNum = currentMatrix.ancestorCrossReference[popupID].i;
+
+19 matches across 5 files
+
+
+Searching 13 files for "subAncestor" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  287: function subAncestor() {
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  740:   let toggleFunctions = ["",addTester,subTester,reDrawFullPedigree, reDrawSelectPedigree, addAncestor,subAncestor, drawAllConnections, reDrawSelectDescendants, addDNAmatch, drawAllConnectionsWithTesterInnerLinks];
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 4027: function subAncestor() {
+ 7208:   let toggleFunctions = ["",addTester,subTester,reDrawFullPedigree, reDrawSelectPedigree, addAncestor,subAncestor, drawAllConnections, reDrawSelectDescendants, addDNAmatch, drawAllConnectionsWithTesterInnerLinks];
+
+<untitled 2056> (isUp):
+   52: subAncestor
+
+5 matches across 4 files
+
+
+Searching 13 files for "edit existing shared" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  635:         "<TR><TH colspan=2 align=center><button class='small' onclick='editAncestor();'>Edit Existing Shared Ancestor</button></TH></TR>" + 
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 7093:         "<TR><TH colspan=2 align=center><button class='small' onclick='editAncestor();'>Edit Existing Shared Ancestor</button></TH></TR>" + 
+
+2 matches across 2 files
+
+
+Searching 13 files for "NOTonWTreeRow" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ ggDNAtesters.js:
+  390:   $(".NOTonWTreeRow").map(function() { this.style.display = isWikiTree == true ? "none" : "revert" ; });
+  502:   $(".NOTonWTreeRow").map(function() { this.style.display = "none" ; });
+  641:   $(".NOTonWTreeRow").map(function() { this.style.display = "none" ; });
+  771:   $(".NOTonWTreeRow").map(function() { this.style.display = "none" ; });
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  209:     contentHTML +=  "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Full Name:</TH><TD><input id=EditAncFullName type=text size=50 value=\"" + ancRec.ancestorName +"\"></TD></TR>" +
+  210:           "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Last Name at Birth:</TH><TD><input id=EditAncLNAB type=text size=50 value=\"" + ancRec.ancestorLNAB +"\"></TD></TR>" ;
+  212:             contentHTML +=  "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Birth Date:</TH><TD> <input id=EditAncBirthDate type=text size=50 value=\""  + thisBirthDate + "\"></TD></TR>" +
+  213:               "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Birth Location:</TH><TD> <input id=EditAncBirthLocation type=text size=50 value=\""  + theBirthLocation + "\"></TD></TR>" ;
+  217:       contentHTML +=  "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Death Date:</TH><TD> <input id=EditAncDeathDate type=text size=50 value=\""  + thisDeathDate + "\"></TD></TR>" +
+  218:         "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Death Location:</TH><TD> <input id=EditAncDeathLocation type=text size=50 value=\""  + theDeathLocation + "\"></TD></TR>" ;
+  227:   contentHTML +=  "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Gender:</TH><TD><input type=radio name=OtherGender id=OtherGenderMale value=Male " + (ancRec.ancestorGender == "Male" ? "checked":"") + " >Male <input type=radio name=OtherGender id=OtherGenderFemale value=Female " + (ancRec.ancestorGender == "Female" ? "checked":"") + ">Female</TD></TR>" +
+  228:         "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Living:</TH><TD><input type=radio name=OtherLiving id=IsOtherLiving value=W " + (ancRec.ancestorIsLiving == "1" ? "checked":"") + ">YES - still living <input type=radio name=OtherLiving id=IsOtherDead value=O " + (ancRec.ancestorIsLiving == "0" ? "checked":"") + ">NO - ancestor is now deceased</TD></TR>" +
+  418:   $(".NOTonWTreeRow").map(function() { this.style.display = "none" ; });
+  517:   $(".NOTonWTreeRow").map(function() { this.style.display = "none" ; });
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  473:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Full Name:</TH><TD id=addTesterFullName><input id=NotWTreeFullName type=text size=50></TD></TR>" +
+  474:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Last Name at Birth:</TH><TD id=addTesterLNAB><input id=NotWTreeLastName type=text size=50></TD></TR>" +
+  475:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Birth Date:</TH><TD id=addTesterBirthDate><input id=NotWTreeBirthDate type=text size=50></TD></TR>" +
+  476:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Birth Location:</TH><TD id=addTesterBirthLocation><input id=NotWTreeBirthLocation type=text size=50></TD></TR>" +
+  477:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Gender:</TH><TD><label id=OtherGenderMaleLabel><input onclick='checkYDNAforNonWikiTreerEntryForm();' type=radio name=OtherGender id=OtherGenderMale value=Male >Male</label> <label id=OtherGenderFemaleLabel><input onclick='checkYDNAforNonWikiTreerEntryForm();' type=radio name=OtherGender id=Othe... <skipped 54 characters> ...
+  478:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Living:</TH><TD><label id=IsOtherLivingLabel><input type=radio name=OtherLiving id=IsOtherLiving value=W checked>YES - still living</label> <label id=IsOtherDeadLabel><input type=radio name=OtherLiving id=IsOtherDead value=O>NO - tester is now deceased</label></TD></TR>" +
+  479:         "<TR  style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer'><TD colspan=2 align=center><HR/><B>DNA Tests Information</B><BR>Select all the DNA Tests done by this Tester<BR/><BR/></TD></TR>" ;
+  481:       contentHTML +="<TR  style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer' valign=top><TH valign=top align=center>Autosomal DNA</TH><TD>";
+  493:       contentHTML +="<TR  style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer' valign=top><TH valign=top align=center>Mitochondrial DNA</TH><TD>";
+  504:       contentHTML +="<TR   id=NotWTreemitoYDNAtestsTR style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer' valign=top><TH valign=top align=center>Y DNA</TH><TD>";
+  517:        contentHTML += "<TR  style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer'><TH>GEDmatch ID:</TH><TD><input class=small id=NotWTreeGEDmatchID type=text size=20></TD></TR>" +
+  518:         "<TR  style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer'><TH>mitoYDNA.org - mtDNA Kit #:</TH><TD><input class=small id=NotWTreemitoYDNA_mtDNAkit type=text size=20></TD></TR>" +
+  519:         "<TR id=NotWTreemitoYDNA_yDNAkitTR style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer'><TH>mitoYDNA.org - Y DNA Kit #:</TH><TD><input class=small id=NotWTreemitoYDNA_yDNAkit type=text size=20><BR><BR></TD></TR>" +
+  521:         "<TR style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer'><TH>mtDNA Haplogroup:</TH><TD><input class=small id=NotWTreemitoHaploMT type=text size=20></TD></TR>" +
+  522:         "<TR id=NotWTreemitoYDNA_HaploY_TR style='display:none;' valign=top class='NOTonWTreeRow NOTonPopUpWTreer'><TH valign=top>Y DNA Haplogroup:</TH><TD><input class=small id=NotWTreemitoHaploY type=text size=20><BR><BR></TD></TR>" ;
+  622:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Full Name:</TH><TD><input id=NotWTreeFullName type=text size=50></TD></TR>" +
+  623:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Last Name at Birth:</TH><TD><input id=NotWTreeLastName type=text size=50></TD></TR>" +
+  624:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Birth Date:</TH><TD><input id=NotWTreeBirthDate type=text size=50></TD></TR>" +
+  625:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Birth Location:</TH><TD><input id=NotWTreeBirthLocation type=text size=50></TD></TR>" +
+  626:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Death Date:</TH><TD><input id=NotWTreeDeathDate type=text size=50></TD></TR>" +
+  627:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Death Location:</TH><TD><input id=NotWTreeDeathLocation type=text size=50></TD></TR>" +
+  628:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Gender:</TH><TD><input type=radio name=OtherGender id=OtherGenderMale value=Male >Male <input type=radio name=OtherGender id=OtherGenderFemale value=Female>Female</TD></TR>" +
+  629:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Living:</TH><TD><input type=radio name=OtherLiving id=IsOtherLiving value=W >YES - still living <input type=radio name=OtherLiving id=IsOtherDead value=O checked>NO - ancestor is now deceased</TD></TR>" +
+ 1647:   contentHTML +=  "<TR  id=selectRoleRow style='display:revert;' class=NOTonWTreeRow><TH>Role:</TH><TD>" + selectorHTML + "</TD></TR>";
+ 1649:     contentHTML +=  "<TR  style='display:revert; border:dotted blue;' class=NOTonWTreeRow><TH>Access:</TH><TD>" + accessHTML + "</TD></TR>";
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 3876:   contentHTML +=  "<TR  id=selectRoleRow style='display:revert;' class=NOTonWTreeRow><TH>Role:</TH><TD>" + selectorHTML + "</TD></TR>";
+ 3878:     contentHTML +=  "<TR  style='display:revert; border:dotted blue;' class=NOTonWTreeRow><TH>Access:</TH><TD>" + accessHTML + "</TD></TR>";
+ 3929:     contentHTML +=  "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Full Name:</TH><TD><input id=EditAncFullName type=text size=50 value=\"" + ancRec.ancestorName +"\"></TD></TR>" +
+ 3930:           "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Last Name at Birth:</TH><TD><input id=EditAncLNAB type=text size=50 value=\"" + ancRec.ancestorLNAB +"\"></TD></TR>" ;
+ 3932:             contentHTML +=  "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Birth Date:</TH><TD> <input id=EditAncBirthDate type=text size=50 value=\""  + thisBirthDate + "\"></TD></TR>" +
+ 3933:               "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Birth Location:</TH><TD> <input id=EditAncBirthLocation type=text size=50 value=\""  + theBirthLocation + "\"></TD></TR>" ;
+ 3937:       contentHTML +=  "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Death Date:</TH><TD> <input id=EditAncDeathDate type=text size=50 value=\""  + thisDeathDate + "\"></TD></TR>" +
+ 3938:         "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Death Location:</TH><TD> <input id=EditAncDeathLocation type=text size=50 value=\""  + theDeathLocation + "\"></TD></TR>" ;
+ 3947:   contentHTML +=  "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Gender:</TH><TD><input type=radio name=OtherGender id=OtherGenderMale value=Male " + (ancRec.ancestorGender == "Male" ? "checked":"") + " >Male <input type=radio name=OtherGender id=OtherGenderFemale value=Female " + (ancRec.ancestorGender == "Female" ? "checked":"") + ">Female</TD></TR>" +
+ 3948:         "<TR  style='display:revert;' class=NOTonWTreeRow><TH>Living:</TH><TD><input type=radio name=OtherLiving id=IsOtherLiving value=W " + (ancRec.ancestorIsLiving == "1" ? "checked":"") + ">YES - still living <input type=radio name=OtherLiving id=IsOtherDead value=O " + (ancRec.ancestorIsLiving == "0" ? "checked":"") + ">NO - ancestor is now deceased</TD></TR>" +
+ 4120:   $(".NOTonWTreeRow").map(function() { this.style.display = isWikiTree == true ? "none" : "revert" ; });
+ 4488:   $(".NOTonWTreeRow").map(function() { this.style.display = "none" ; });
+ 4637:   $(".NOTonWTreeRow").map(function() { this.style.display = "none" ; });
+ 4776:   $(".NOTonWTreeRow").map(function() { this.style.display = "none" ; });
+ 4906:   $(".NOTonWTreeRow").map(function() { this.style.display = "none" ; });
+ 5001:   $(".NOTonWTreeRow").map(function() { this.style.display = "none" ; });
+ 6917:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Full Name:</TH><TD id=addTesterFullName><input id=NotWTreeFullName type=text size=50></TD></TR>" +
+ 6918:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Last Name at Birth:</TH><TD id=addTesterLNAB><input id=NotWTreeLastName type=text size=50></TD></TR>" +
+ 6919:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Birth Date:</TH><TD id=addTesterBirthDate><input id=NotWTreeBirthDate type=text size=50></TD></TR>" +
+ 6920:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Birth Location:</TH><TD id=addTesterBirthLocation><input id=NotWTreeBirthLocation type=text size=50></TD></TR>" +
+ 6921:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Gender:</TH><TD><label id=OtherGenderMaleLabel><input onclick='checkYDNAforNonWikiTreerEntryForm();' type=radio name=OtherGender id=OtherGenderMale value=Male >Male</label> <label id=OtherGenderFemaleLabel><input onclick='checkYDNAforNonWikiTreerEntryForm();' type=radio name=OtherGender id=Othe... <skipped 54 characters> ...
+ 6922:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Living:</TH><TD><label id=IsOtherLivingLabel><input type=radio name=OtherLiving id=IsOtherLiving value=W checked>YES - still living</label> <label id=IsOtherDeadLabel><input type=radio name=OtherLiving id=IsOtherDead value=O>NO - tester is now deceased</label></TD></TR>" +
+ 6923:         "<TR  style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer'><TD colspan=2 align=center><HR/><B>DNA Tests Information</B><BR>Select all the DNA Tests done by this Tester<BR/><BR/></TD></TR>" ;
+ 6925:       contentHTML +="<TR  style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer' valign=top><TH valign=top align=center>Autosomal DNA</TH><TD>";
+ 6937:       contentHTML +="<TR  style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer' valign=top><TH valign=top align=center>Mitochondrial DNA</TH><TD>";
+ 6948:       contentHTML +="<TR   id=NotWTreemitoYDNAtestsTR style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer' valign=top><TH valign=top align=center>Y DNA</TH><TD>";
+ 6961:        contentHTML += "<TR  style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer'><TH>GEDmatch ID:</TH><TD><input class=small id=NotWTreeGEDmatchID type=text size=20></TD></TR>" +
+ 6962:         "<TR  style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer'><TH>mitoYDNA.org - mtDNA Kit #:</TH><TD><input class=small id=NotWTreemitoYDNA_mtDNAkit type=text size=20></TD></TR>" +
+ 6963:         "<TR id=NotWTreemitoYDNA_yDNAkitTR style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer'><TH>mitoYDNA.org - Y DNA Kit #:</TH><TD><input class=small id=NotWTreemitoYDNA_yDNAkit type=text size=20><BR><BR></TD></TR>" +
+ 6965:         "<TR style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer'><TH>mtDNA Haplogroup:</TH><TD><input class=small id=NotWTreemitoHaploMT type=text size=20></TD></TR>" +
+ 6966:         "<TR id=NotWTreemitoYDNA_HaploY_TR style='display:none;' valign=top class='NOTonWTreeRow NOTonPopUpWTreer'><TH valign=top>Y DNA Haplogroup:</TH><TD><input class=small id=NotWTreemitoHaploY type=text size=20><BR><BR></TD></TR>" ;
+ 7080:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Full Name:</TH><TD><input id=NotWTreeFullName type=text size=50></TD></TR>" +
+ 7081:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Last Name at Birth:</TH><TD><input id=NotWTreeLastName type=text size=50></TD></TR>" +
+ 7082:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Birth Date:</TH><TD><input id=NotWTreeBirthDate type=text size=50></TD></TR>" +
+ 7083:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Birth Location:</TH><TD><input id=NotWTreeBirthLocation type=text size=50></TD></TR>" +
+ 7084:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Death Date:</TH><TD><input id=NotWTreeDeathDate type=text size=50></TD></TR>" +
+ 7085:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Death Location:</TH><TD><input id=NotWTreeDeathLocation type=text size=50></TD></TR>" +
+ 7086:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Gender:</TH><TD><input type=radio name=OtherGender id=OtherGenderMale value=Male >Male <input type=radio name=OtherGender id=OtherGenderFemale value=Female>Female</TD></TR>" +
+ 7087:         "<TR  style='display:none;' class=NOTonWTreeRow><TH>Living:</TH><TD><input type=radio name=OtherLiving id=IsOtherLiving value=W >YES - still living <input type=radio name=OtherLiving id=IsOtherDead value=O checked>NO - ancestor is now deceased</TD></TR>" +
+
+78 matches across 4 files
+
+
+Searching 13 files for "editAncestor" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  176: function editAncestor( ancNum) {
+  177:   console.log("editAncestor", {ancNum});
+  507:   // document.getElementById("editAncestorButton").style.display = "none";
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  635:         "<TR style='display:none;' class=NEWonWTreeRow><TH colspan=2 align=center><button id=editAncestorButton class='small' onclick='editAncestor();'>Edit This Shared Ancestor</button></TH></TR>" + 
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAlists.js:
+  287:     editAncestor(thingID);
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 3896: function editAncestor( ancNum) {
+ 3897:   console.log("editAncestor", {ancNum});
+ 5841:     editAncestor(thingID);
+ 7093:         "<TR><TH colspan=2 align=center><button class='small' onclick='editAncestor();'>Edit Existing Shared Ancestor</button></TH></TR>" + 
+
+<untitled 2056> (isUp):
+   50: editAncestor
+
+11 matches across 5 files
+
+
+Searching 13 files for "loadUpWikiTreeSharedAncestor" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  296: async function loadUpWikiTreeSharedAncestor(WTID) {
+  601:     loadUpWikiTreeSharedAncestor(theWTID);
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 4366: async function loadUpWikiTreeSharedAncestor(WTID) {
+ 5078:     loadUpWikiTreeSharedAncestor(theWTID);
+
+4 matches across 2 files
+
+
+Searching 13 files for "getMatrixDetailsAndUpdate" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ ggDNAtesters.js:
+  384:   getMatrixDetailsAndUpdate( currentMatrix.matrixID );
+  576:   getMatrixDetailsAndUpdate(  currentMatrix.matrixID, false );
+  715:   getMatrixDetailsAndUpdate(  currentMatrix.matrixID, false );
+  850:   getMatrixDetailsAndUpdate(  currentMatrix.matrixID, false );
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  167:   getMatrixDetailsAndUpdate( currentMatrix.matrixID );
+  502:   await getMatrixDetailsAndUpdate(  currentMatrix.matrixID, false );
+  596:   getMatrixDetailsAndUpdate(  currentMatrix.matrixID, false );
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 1058:   getMatrixDetailsAndUpdate(  currentMatrix.matrixID );
+ 1062: async function getMatrixDetailsAndUpdate( ID, returnHomeAfterDetails = true ) {
+ 1573:   getMatrixDetailsAndUpdate( currentMatrix.matrixID );
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 2927:   getMatrixDetailsAndUpdate(  currentMatrix.matrixID );
+ 2931: async function getMatrixDetailsAndUpdate( ID, returnHomeAfterDetails = true ) {
+ 3679:   getMatrixDetailsAndUpdate( currentMatrix.matrixID );
+ 3745:   getMatrixDetailsAndUpdate( currentMatrix.matrixID );
+ 3798:   getMatrixDetailsAndUpdate( currentMatrix.matrixID );
+ 4572:   getMatrixDetailsAndUpdate(  currentMatrix.matrixID, false );
+ 4711:   getMatrixDetailsAndUpdate(  currentMatrix.matrixID, false );
+ 4850:   getMatrixDetailsAndUpdate(  currentMatrix.matrixID, false );
+ 4985:   getMatrixDetailsAndUpdate(  currentMatrix.matrixID, false );
+ 5065:   getMatrixDetailsAndUpdate(  currentMatrix.matrixID, false );
+
+20 matches across 4 files
+
+
+Searching 13 files for "drawSelectedDescendancy" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAdrawing.js:
+  792: function drawSelectedDescendancy( ancNum ) {
+ 2334:     drawSelectedDescendancy( ancVal );
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 1033: function drawSelectedDescendancy( ancNum ) {
+ 2861:     drawSelectedDescendancy( ancVal );
+
+<untitled 2056> (isUp):
+   14: drawSelectedDescendancy
+
+5 matches across 3 files
+
+
+Searching 13 files for "DNA Tests Information" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  479:         "<TR  style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer'><TD colspan=2 align=center><HR/><B>DNA Tests Information</B><BR>Select all the DNA Tests done by this Tester<BR/><BR/></TD></TR>" ;
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 6923:         "<TR  style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer'><TD colspan=2 align=center><HR/><B>DNA Tests Information</B><BR>Select all the DNA Tests done by this Tester<BR/><BR/></TD></TR>" ;
+
+2 matches across 2 files
+
+
+Searching 13 files for "retrieveTestersAncestorsFromWikiTree" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 1088:   retrieveTestersAncestorsFromWikiTree();
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  138: function retrieveTestersAncestorsFromWikiTree() {
+  139:   console.log("DOING retrieveTestersAncestorsFromWikiTree");
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 2957:   retrieveTestersAncestorsFromWikiTree();
+ 2973: function retrieveTestersAncestorsFromWikiTree() {
+ 2974:   console.log("DOING retrieveTestersAncestorsFromWikiTree");
+
+<untitled 2056> (isUp):
+   28: retrieveTestersAncestorsFromWikiTree
+
+7 matches across 4 files
+
+
+Searching 13 files for "ion loadInfoFromWikiTree" (regex)
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  198: 		async function loadInfoFromWikiTree(action = 'getPeople', keys = "Clarke-11007", requestType = 'person') {
+
+1 match in 1 file
+
+
+Searching 13 files for "mtDNA Kit" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  461:   //   theInnerHTML += "<TR><TD align=right><B>mitoYDNA.org mtDNA Kit #:</B></TD><TD><A target=_blank href=https://www.mitoydna.org/public/mtKit?MtyID=" + mitoYDNA_mtDNAkit + ">" + mitoYDNA_mtDNAkit + "</A></TD></TR>";
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  518:         "<TR  style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer'><TH>mitoYDNA.org - mtDNA Kit #:</TH><TD><input class=small id=NotWTreemitoYDNA_mtDNAkit type=text size=20></TD></TR>" +
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAdrawing.js:
+  457:                 theKitNumsHTML += "mitoYDNA.org mtDNA Kit #: <A target=_blank href='https://www.mitoydna.org/public/mtKit?MtyID=" + currentMatrix.details.testerList[theTesterI].testerMitoYmtKit + "'>" + currentMatrix.details.testerList[theTesterI].testerMitoYmtKit + "</A><BR/>";
+  460:                 theKitNumsHTML += "mitoYDNA.org mtDNA Kit #: <A target=_blank href='https://www.mitoydna.org/public/YKit?MtyID=" + currentMatrix.details.testerList[theTesterI].testerMitoYyKit + "'>" + currentMatrix.details.testerList[theTesterI].testerMitoYyKit + "</A><BR/>";
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  549:     theInnerHTML += "<TR><TD align=right><B>mitoYDNA.org mtDNA Kit #:</B></TD><TD><A target=_blank href=https://www.mitoydna.org/public/mtKit?MtyID=" + mitoYDNA_mtDNAkit + ">" + mitoYDNA_mtDNAkit + "</A></TD></TR>";
+  701:     theInnerHTML += "<TR><TD align=right><B>mitoYDNA.org mtDNA Kit #:</B></TD><TD><A target=_blank href=https://www.mitoydna.org/public/mtKit?MtyID=" + mitoYDNA_mtDNAkit + ">" + mitoYDNA_mtDNAkit + "</A></TD></TR>";
+  842:     theInnerHTML += "<TR><TD align=right><B>mitoYDNA.org mtDNA Kit #:</B></TD><TD><A target=_blank href=https://www.mitoydna.org/public/mtKit?MtyID=" + mitoYDNA_mtDNAkit + ">" + mitoYDNA_mtDNAkit + "</A></TD></TR>";
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+  554:                 theKitNumsHTML += "mitoYDNA.org mtDNA Kit #: <A target=_blank href='https://www.mitoydna.org/public/mtKit?MtyID=" + currentMatrix.details.testerList[theTesterI].testerMitoYmtKit + "'>" + currentMatrix.details.testerList[theTesterI].testerMitoYmtKit + "</A><BR/>";
+  557:                 theKitNumsHTML += "mitoYDNA.org mtDNA Kit #: <A target=_blank href='https://www.mitoydna.org/public/YKit?MtyID=" + currentMatrix.details.testerList[theTesterI].testerMitoYyKit + "'>" + currentMatrix.details.testerList[theTesterI].testerMitoYyKit + "</A><BR/>";
+ 4531:   //   theInnerHTML += "<TR><TD align=right><B>mitoYDNA.org mtDNA Kit #:</B></TD><TD><A target=_blank href=https://www.mitoydna.org/public/mtKit?MtyID=" + mitoYDNA_mtDNAkit + ">" + mitoYDNA_mtDNAkit + "</A></TD></TR>";
+ 4670:     theInnerHTML += "<TR><TD align=right><B>mitoYDNA.org mtDNA Kit #:</B></TD><TD><A target=_blank href=https://www.mitoydna.org/public/mtKit?MtyID=" + mitoYDNA_mtDNAkit + ">" + mitoYDNA_mtDNAkit + "</A></TD></TR>";
+ 4809:     theInnerHTML += "<TR><TD align=right><B>mitoYDNA.org mtDNA Kit #:</B></TD><TD><A target=_blank href=https://www.mitoydna.org/public/mtKit?MtyID=" + mitoYDNA_mtDNAkit + ">" + mitoYDNA_mtDNAkit + "</A></TD></TR>";
+ 4950:     theInnerHTML += "<TR><TD align=right><B>mitoYDNA.org mtDNA Kit #:</B></TD><TD><A target=_blank href=https://www.mitoydna.org/public/mtKit?MtyID=" + mitoYDNA_mtDNAkit + ">" + mitoYDNA_mtDNAkit + "</A></TD></TR>";
+ 6962:         "<TR  style='display:none;' class='NOTonWTreeRow NOTonPopUpWTreer'><TH>mitoYDNA.org - mtDNA Kit #:</TH><TD><input class=small id=NotWTreemitoYDNA_mtDNAkit type=text size=20></TD></TR>" +
+
+14 matches across 5 files
+
+
+Searching 16 files for "addTesterTopLabel2" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  470:         "<TR id=TesterTypeRadioBtnTR><TH colspan=2 align=center><label><input onclick='toggleNewTesterRows(true);' type=radio name=TesterType id=IsWikiTreeMember value=W checked>WIKITREE MEMBER</label><label id=addTesterTopLabel2> <input onclick='toggleNewTesterRows(false);' type=radio name=TesterType id=IsNonMember value=O>Not on WIKITREE</label></TH></TR>" + 
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  417:   document.getElementById("addTesterTopLabel2").innerHTML = "<BR>" + "<A id=PopupWikiTreeTesterName target=_blank href='https://www.wikitree.com/wiki/" + thePerson.Name + "'>" + thePerson.Name + "</A>";
+ 1104:       document.getElementById("addTesterTopLabel2").innerHTML = "<BR>" + "<A id=PopupWikiTreeTesterName target=_blank href='https://www.wikitree.com/wiki/" + thePerson.Name + "'>" + thePerson.Name + "</A>";
+ 1165:     document.getElementById("addTesterTopLabel2").innerHTML = "<BR>" + "<A id=PopupWikiTreeTesterName target=_blank href='https://www.wikitree.com/wiki/" + thePerson.Name + "'>" + thePerson.Name + "</A>";
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 4331:   document.getElementById("addTesterTopLabel2").innerHTML = "<BR>" + "<A id=PopupWikiTreeTesterName target=_blank href='https://www.wikitree.com/wiki/" + thePerson.Name + "'>" + thePerson.Name + "</A>";
+ 6347:       document.getElementById("addTesterTopLabel2").innerHTML = "<BR>" + "<A id=PopupWikiTreeTesterName target=_blank href='https://www.wikitree.com/wiki/" + thePerson.Name + "'>" + thePerson.Name + "</A>";
+ 6405:     document.getElementById("addTesterTopLabel2").innerHTML = "<BR>" + "<A id=PopupWikiTreeTesterName target=_blank href='https://www.wikitree.com/wiki/" + thePerson.Name + "'>" + thePerson.Name + "</A>";
+ 6914:         "<TR id=TesterTypeRadioBtnTR><TH colspan=2 align=center><label><input onclick='toggleNewTesterRows(true);' type=radio name=TesterType id=IsWikiTreeMember value=W checked>WIKITREE MEMBER</label><label id=addTesterTopLabel2> <input onclick='toggleNewTesterRows(false);' type=radio name=TesterType id=IsNonMember value=O>Not on WIKITREE</label></TH></TR>" + 
+
+8 matches across 3 files
+
+
+Searching 16 files for "edit this shared ancestor" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  635:         "<TR style='display:none;' class=NEWonWTreeRow><TH colspan=2 align=center><button id=editAncestorButton class='small' onclick='editAncestor();'>Edit This Shared Ancestor</button></TH></TR>" + 
+
+1 match in 1 file
+
+
+Searching 16 files for "currentMatrix.settings =" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 1026:   currentMatrix.settings = {LivingNames:"Full",ShowLivingDates:true,ShowLivingPlaces:true,NameFormat:"LNAB",LastNameAllCaps:false};
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 2895:   currentMatrix.settings = {};
+
+2 matches across 2 files
+
+
+Searching 16 files for "NameFormat.* =" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  574:         "<label><input type=radio name=nameFormat id=nameFormatCheckboxABC onchange='reDrawFullPedigree(0);' value='ABC' " + (currentSettings.FullPedigree.nameFormat == "ABC" ? "checked" : "" ) + ">ABC "  + "</label>" +
+  575:           "<label><input type=radio name=nameFormat id=nameFormatCheckboxFirst onchange='reDrawFullPedigree(0);' value='First'" + (currentSettings.FullPedigree.nameFormat == "First" ? "checked" : "" ) + ">First "  + "</label>" +
+  576:           "<label><input type=radio name=nameFormat id=nameFormatCheckboxLast onchange='reDrawFullPedigree(0);' value='Last'" + (currentSettings.FullPedigree.nameFormat == "Last" ? "checked" : "" ) + ">Last "  + "</label>" +
+  577:           "<label><input type=radio name=nameFormat id=nameFormatCheckboxFull onchange='reDrawFullPedigree(0);' value='Full'" + (currentSettings.FullPedigree.nameFormat == "Full" ? "checked" : "" ) + ">Full "  + "</label>" +
+  585:           "<label><input type=radio name=directionFormat id=nameFormatCheckboxNWNE onchange='reDrawFullPedigree(0);' value='NWNE' " + (currentSettings.FullPedigree.directionFormat == "NWNE" ? "checked" : "" ) + ">&nwarr;&nearr; &nbsp;&nbsp; " + "</label>" +
+  586:           "<label><input type=radio name=directionFormat id=nameFormatCheckboxUpNE onchange='reDrawFullPedigree(0);' value='UpNE' " + (currentSettings.FullPedigree.directionFormat == "UpNE" ? "checked" : "" ) + ">&uarr;&nearr; &nbsp;&nbsp; " + "</label>" +
+  587:           "<label><input type=radio name=directionFormat id=nameFormatCheckboxNWUp onchange='reDrawFullPedigree(0);' value='NWUp' " + (currentSettings.FullPedigree.directionFormat == "NWUp" ? "checked" : "" ) + ">&nwarr;&uarr;"  + "</label>" +
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAdrawing.js:
+   48: 		if (currentMatrix.settings.NameFormat == "LNAB") {
+   50: 		} else if (currentMatrix.settings.NameFormat == "CLN") {
+   52: 		} else if (currentMatrix.settings.NameFormat == "Long") {
+   64: 		if (currentMatrix.settings.NameFormat == "LNAB" || currentMatrix.settings.NameFormat == "CLN") {
+   73: 		} else if (currentMatrix.settings.NameFormat == "Long") {
+   85: 		if (currentMatrix.settings.NameFormat == "LNAB") {
+   91: 		} else if (currentMatrix.settings.NameFormat == "CLN" || currentMatrix.settings.NameFormat == "Long") {
+  567:     if (document.getElementsByName("nameFormat")[i].checked == true) {
+  573:   currentSettings.FullPedigree.nameFormat = theStyle;
+ 2152:     if (document.getElementById("nameFormatCheckboxABC").checked == true) {
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAsettings.js:
+   57: 	    currentMatrix.settings['NameFormat'] = dispSetting;
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+  822:     if (document.getElementsByName("nameFormat")[i].checked == true) {
+  828:   currentSettings.FullPedigree.nameFormat = theStyle;
+ 2693:     if (document.getElementById("nameFormatCheckboxABC").checked == true) {
+ 7013:           // "<label><input type=radio name=nameFormat id=nameFormatCheckboxABC onchange='reDrawFullPedigree(0);' value='ABC' " + (currentSettings.FullPedigree.nameFormat == "ABC" ? "checked" : "" ) + ">ABC "  + "</label>" +
+ 7014:           // "<label><input type=radio name=nameFormat id=nameFormatCheckboxFirst onchange='reDrawFullPedigree(0);' value='First'" + (currentSettings.FullPedigree.nameFormat == "First" ? "checked" : "" ) + ">First "  + "</label>" +
+ 7015:           // "<label><input type=radio name=nameFormat id=nameFormatCheckboxLast onchange='reDrawFullPedigree(0);' value='Last'" + (currentSettings.FullPedigree.nameFormat == "Last" ? "checked" : "" ) + ">Last "  + "</label>" +
+ 7016:           // "<label><input type=radio name=nameFormat id=nameFormatCheckboxFull onchange='reDrawFullPedigree(0);' value='Full'" + (currentSettings.FullPedigree.nameFormat == "Full" ? "checked" : "" ) + ">Full "  + "</label>" +
+ 7022:           // "<label><input type=radio name=directionFormat id=nameFormatCheckboxNWNE onchange='reDrawFullPedigree(0);' value='NWNE' " + (currentSettings.FullPedigree.directionFormat == "NWNE" ? "checked" : "" ) + ">&nwarr;&nearr; &nbsp;&nbsp; " + "</label>" +
+ 7023:           // "<label><input type=radio name=directionFormat id=nameFormatCheckboxUpNE onchange='reDrawFullPedigree(0);' value='UpNE' " + (currentSettings.FullPedigree.directionFormat == "UpNE" ? "checked" : "" ) + ">&uarr;&nearr; &nbsp;&nbsp; " + "</label>" +
+ 7024:           // "<label><input type=radio name=directionFormat id=nameFormatCheckboxNWUp onchange='reDrawFullPedigree(0);' value='NWUp' " + (currentSettings.FullPedigree.directionFormat == "NWUp" ? "checked" : "" ) + ">&nwarr;&uarr;"  + "</label>" +
+ 7032:         "<label><input type=radio name=nameFormat id=nameFormatCheckboxABC onchange='reDrawFullPedigree(0);' value='ABC' " + (currentSettings.FullPedigree.nameFormat == "ABC" ? "checked" : "" ) + ">ABC "  + "</label>" +
+ 7033:           "<label><input type=radio name=nameFormat id=nameFormatCheckboxFirst onchange='reDrawFullPedigree(0);' value='First'" + (currentSettings.FullPedigree.nameFormat == "First" ? "checked" : "" ) + ">First "  + "</label>" +
+ 7034:           "<label><input type=radio name=nameFormat id=nameFormatCheckboxLast onchange='reDrawFullPedigree(0);' value='Last'" + (currentSettings.FullPedigree.nameFormat == "Last" ? "checked" : "" ) + ">Last "  + "</label>" +
+ 7035:           "<label><input type=radio name=nameFormat id=nameFormatCheckboxFull onchange='reDrawFullPedigree(0);' value='Full'" + (currentSettings.FullPedigree.nameFormat == "Full" ? "checked" : "" ) + ">Full "  + "</label>" +
+ 7043:           "<label><input type=radio name=directionFormat id=nameFormatCheckboxNWNE onchange='reDrawFullPedigree(0);' value='NWNE' " + (currentSettings.FullPedigree.directionFormat == "NWNE" ? "checked" : "" ) + ">&nwarr;&nearr; &nbsp;&nbsp; " + "</label>" +
+ 7044:           "<label><input type=radio name=directionFormat id=nameFormatCheckboxUpNE onchange='reDrawFullPedigree(0);' value='UpNE' " + (currentSettings.FullPedigree.directionFormat == "UpNE" ? "checked" : "" ) + ">&uarr;&nearr; &nbsp;&nbsp; " + "</label>" +
+ 7045:           "<label><input type=radio name=directionFormat id=nameFormatCheckboxNWUp onchange='reDrawFullPedigree(0);' value='NWUp' " + (currentSettings.FullPedigree.directionFormat == "NWUp" ? "checked" : "" ) + ">&nwarr;&uarr;"  + "</label>" +
+
+35 matches across 4 files
+
+
+Searching 16 files for "updateprivacysetting" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 1397:                 "<input type=radio id=newMatrixPrivacyRadio2 name=privacySettingDefaultLiving value='FN'  onclick='updatePrivacySetting(1, true);' >Living people: First Names only  " + 
+ 1398:                 "<br/><input type=radio id=newMatrixPrivacyRadio3 name=privacySettingDefaultLiving value='LN'  onclick='updatePrivacySetting(2, true);' >Living people: Last Names only  " + 
+ 1399:                 "<br/><input type=radio id=newMatrixPrivacyRadio4 name=privacySettingDefaultLiving value='ABC'  onclick='updatePrivacySetting(3, true);' >Living people: Initials only  " + 
+ 1400:                 "<br/><input type=radio id=newMatrixPrivacyRadio5 name=privacySettingDefaultLiving value='Living'  onclick='updatePrivacySetting(4, true);' >Living people: 'Living'  "  
+ 1461:                 "<input type=radio id=newMatrixPrivacyRadio2 name=privacySettingDefaultLiving value='FN'  onclick='updatePrivacySetting(1, true);' "+ (currentMatrix.settings.living == "FN" ? "checked":"") +">Living people: First Names only  " + 
+ 1462:                 "<br/><input type=radio id=newMatrixPrivacyRadio3 name=privacySettingDefaultLiving value='LN'  onclick='updatePrivacySetting(2, true);' "+ (currentMatrix.settings.living == "LN" ? "checked":"") +">Living people: Last Names only  " + 
+ 1463:                 "<br/><input type=radio id=newMatrixPrivacyRadio4 name=privacySettingDefaultLiving value='ABC'  onclick='updatePrivacySetting(3, true);' "+ (currentMatrix.settings.living == "ABC" ? "checked":"") +">Living people: Initials only  " + 
+ 1464:                 "<br/><input type=radio id=newMatrixPrivacyRadio5 name=privacySettingDefaultLiving value='Living'  onclick='updatePrivacySetting(4, true);' "+ (currentMatrix.settings.living == "Living" ? "checked":"") +">Living people: 'Living'  "  
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAsettings.js:
+   22: 			updatePrivacySetting(i , false);
+   26: 	updatePrivacySetting(5 , false);
+   28: 	updatePrivacySetting(6 , false);
+   41: function updatePrivacySetting(num , doNow = true, whichNum=0) {
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  471: 				        		 <P align=left><label><input type=radio id=privacyRadio1 name=privacySettingLiving value='Full' checked onclick='updatePrivacySetting(0, true);' >Display all Names </label><br/>
+  472: 				        <br/><label><input type=radio id=privacyRadio2 name=privacySettingLiving value='FN'  onclick='updatePrivacySetting(1, true);' >Living people: First Names only  </label>
+  473: 				        <br/><label><input type=radio id=privacyRadio3 name=privacySettingLiving value='LN'  onclick='updatePrivacySetting(2, true);' >Living people: Last Names only  </label>
+  474: 				        <br/><label><input type=radio id=privacyRadio4 name=privacySettingLiving value='ABC'  onclick='updatePrivacySetting(3, true);' >Living people: Initials only  </label>
+  475: 				        <br/><label><input type=radio id=privacyRadio5 name=privacySettingLiving value='Living'  onclick='updatePrivacySetting(4, true);' >Living people: 'Living'  </label>
+  477: 				        <br/><label><input type=checkBox id=privacyCheckbox6 name=privacySettingDates value='showDates' checked onclick='updatePrivacySetting(5,true;'  >Show Dates for Living people  </label>
+  478: 				        <br/><label><input type=checkBox id=privacyCheckbox7 name=privacySettingPlaces value='showPlaces' checked onclick='updatePrivacySetting(6,true;'  >Show Places for Living people  </label>
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 3483:                 "<input type=radio id=newMatrixPrivacyRadio2 name=privacySettingDefaultLiving value='FN'  onclick='updatePrivacySetting(1, false);' >Living people: First Names only  " + 
+ 3484:                 "<br/><input type=radio id=newMatrixPrivacyRadio3 name=privacySettingDefaultLiving value='LN'  onclick='updatePrivacySetting(2, false);' >Living people: Last Names only  " + 
+ 3485:                 "<br/><input type=radio id=newMatrixPrivacyRadio4 name=privacySettingDefaultLiving value='ABC'  onclick='updatePrivacySetting(3, false);' >Living people: Initials only  " + 
+ 3486:                 "<br/><input type=radio id=newMatrixPrivacyRadio5 name=privacySettingDefaultLiving value='Living'  onclick='updatePrivacySetting(4, false);' >Living people: 'Living'  "  
+ 3547:                 "<input type=radio id=newMatrixPrivacyRadio2 name=privacySettingDefaultLiving value='FN'  onclick='updatePrivacySetting(1, false);' "+ (currentMatrix.settings.living == "FN" ? "checked":"") +">Living people: First Names only  " + 
+ 3548:                 "<br/><input type=radio id=newMatrixPrivacyRadio3 name=privacySettingDefaultLiving value='LN'  onclick='updatePrivacySetting(2, false);' "+ (currentMatrix.settings.living == "LN" ? "checked":"") +">Living people: Last Names only  " + 
+ 3549:                 "<br/><input type=radio id=newMatrixPrivacyRadio4 name=privacySettingDefaultLiving value='ABC'  onclick='updatePrivacySetting(3, false);' "+ (currentMatrix.settings.living == "ABC" ? "checked":"") +">Living people: Initials only  " + 
+ 3550:                 "<br/><input type=radio id=newMatrixPrivacyRadio5 name=privacySettingDefaultLiving value='Living'  onclick='updatePrivacySetting(4, false);' "+ (currentMatrix.settings.living == "Living" ? "checked":"") +">Living people: 'Living'  "  
+ 7367: function updatePrivacySetting(num , doNow = true, whichNum=0) {
+
+<untitled 2056> (isUp):
+   92: updatePrivacySetting
+
+29 matches across 5 files
+
+
+Searching 16 files for "replace\(" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  445:       birthInfo = personObj.BirthDate.replace(/-00/g,"") + "<BR/>" + personObj.BirthLocation ;
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  271:   document.getElementById("TABLEinBigHeader").innerHTML = document.getElementById("TABLEinBigHeader").innerHTML.replace("2400px","").replace("</tr>", extraTR);
+  342:   currentMatrix.currentModeNum = 1.0 * thisMode.replace("toggleMode","");
+  355:   let thisModeNum = 1.0 * thisMode.replace("toggleMode","");
+  763:   let thisModeNum = 1.0 * thisMode.replace("toggleMode","");
+  773:         thisImage.src = thisImage.src.replace(".png","True.png")
+  777:         thisImage.src = thisImage.src.replace("True.png",".png")
+ 1188:       let thisTestBin = thisDNAmatch.dmType.replace("DNA","Tests");
+ 1221:   currentMatrix.name = /*encodeURI*/( document.getElementById("newMatrixFullName").value) ;//.replace(/'/g, "%27"); // "Greg's Matrilineal line following mtDNA back to France";
+ 1222:   currentMatrix.shortName = /*encodeURI*/( document.getElementById("newMatrixShortName").value); //.replace(/'/g, "%27"); //"Greg's mtDNA lineage";
+ 1225:   currentMatrix.description = /*encodeURI*/( document.getElementById("newMatrixDescription").value); //.replace(/'/g, "%27");; //"Greg's mtDNA lineage";
+ 1295:   currentMatrix.name = /*encodeURI*/( document.getElementById("newMatrixFullName").value) ;//.replace(/'/g, "%27"); // "Greg's Matrilineal line following mtDNA back to France";
+ 1296:   currentMatrix.shortName = /*encodeURI*/( document.getElementById("newMatrixShortName").value); //.replace(/'/g, "%27"); //"Greg's mtDNA lineage";
+ 1299:   currentMatrix.description = /*encodeURI*/( document.getElementById("newMatrixDescription").value); //.replace(/'/g, "%27");; //"Greg's mtDNA lineage";
+ 1323:   currentMatrix.matrixOtherLinks = document.getElementById("newMatrixOtherLinks").value.replace(/\n/g, " "); 
+ 1345:   let theOtherLinks  = document.getElementById("newMatrixOtherLinks").value.replace(/\n/g, " "); 
+ 1760:         thisImage.src = thisImage.src.replace(".png","True.png")
+ 1764:         thisImage.src = thisImage.src.replace("True.png",".png")
+ 2010:         thisTestObject["TestBin"] = thisTestObject.type.replace("DNA","Tests");
+ 2237:         let thisTypeMini = thisType.replace("DNA","");
+ 2899:     return  liveName + ", b. " + getPrivateFieldName(personID, "BirthDate").replace("-00-00", "") + ", " + getPrivateFieldName(personID, "BirthLocation") ;
+ 2901:     return liveName + ", b. " + getPrivateFieldName(personID, "BirthDate").replace("-00-00", "") ;
+ 2937:     return  liveName + ", b. " + getPrivateFieldName(personID, "BirthDate").replace("-00-00", "") + ", " + getPrivateFieldName(personID, "BirthLocation") ;
+ 2939:     return liveName + ", b. " + getPrivateFieldName(personID, "BirthDate").replace("-00-00", "") ;
+ 2973:     return  liveName + ", b. " + getPrivateFieldName(personID, "BirthDate").replace("-00-00", "") + ", " + getPrivateFieldName(personID, "BirthLocation") + theStatus + theLink;
+ 2975:     return liveName + ",b. " + getPrivateFieldName(personID, "BirthDate").replace("-00-00", "") + theStatus + theLink;
+ 2986:     return   " b. " + getPrivateFieldName(personID, "BirthDate").replace("-00-00", "") + ", " + getPrivateFieldName(personID, "BirthLocation") ;
+ 2988:     return  " b. " + getPrivateFieldName(personID, "BirthDate").replace("-00-00", "") ;
+ 3095:     theText =    " d. " + PeopleCollection[personID].DeathDate.replace("-00-00", "") + ", " + PeopleCollection[personID].DeathLocation ;
+ 3097:     theText =   " d. " + PeopleCollection[personID].DeathDate.replace("-00-00", "") ;
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAdrawing.js:
+   56: 		theObj.name = theObj.name.replace( thePerson.LastNameCurrent , "<BR/>"  + thePerson.LastNameCurrent );
+   57: 		theObj.name = theObj.name.replace( "(" + thePerson.LastNameAtBirth + ")" , "<BR/>("  + thePerson.LastNameAtBirth  + ")");
+   59: 			theObj.name = theObj.name.replace( thePerson.LastNameAtBirth , thePerson.LastNameAtBirth.toUpperCase() ).replace( thePerson.LastNameCurrent , thePerson.LastNameCurrent.toUpperCase() )
+   99: 			theObj.name = theObj.name.replace( thePerson.LastNameAtBirth , thePerson.LastNameAtBirth.toUpperCase() ).replace( thePerson.LastNameCurrent , thePerson.LastNameCurrent.toUpperCase() )
+  104: 		let nameParts = thePerson.LongNamePrivate.replace("(","").replace(")","").split(" ");
+  133:   //     displayName = thePerson.RealName.replace(" ","<BR/>");
+  260:       eyeImageCode = eyeImageCode.replace("Open","Closed");
+  285:       eyeIMG.src = eyeIMG.src.replace("Open","Closed");
+  290:       eyeIMG.src = eyeIMG.src.replace("Closed","Open");
+  348:     let nameObj = getDisplayNameObject(thePeopleList[theID], "Full").replace("<BR/>","");
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAlists.js:
+  113:   theListTitle = theListTitle.replace("sss","ss");
+  134:     theInnerHTML += "<TH " + colSpan + " style='padding:5px;' >" + listObj.regFields[j].replace("|BD","").replace("|B","").substring(startOfUniqueFieldName)  + "</TH>";
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAmatches.js:
+  154:       let thisMatchBin = RowIDarray[1].replace("DNA","Tests");
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  219:   theTesterRecord.RealName = thisTester.testerName.replace(thisTester.testerLNAB,"");
+  766:         let theDNAtype = allDNAtestTypes[i].type.replace("DNA","");
+  961:         let theDNAtype = allDNAtestTypes[i].type.replace("DNA","");
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+  285:       displayName = thePerson.RealName.replace(" ","<BR/>");
+  356:       eyeImageCode = eyeImageCode.replace("Open","Closed");
+  381:       eyeIMG.src = eyeIMG.src.replace("Open","Closed");
+  386:       eyeIMG.src = eyeIMG.src.replace("Closed","Open");
+ 3026:   theTesterRecord.RealName = thisTester.testerName.replace(thisTester.testerLNAB,"");
+ 3276:       let thisTestBin = thisDNAmatch.dmType.replace("DNA","Tests");
+ 3307:   currentMatrix.name = /*encodeURI*/( document.getElementById("newMatrixFullName").value) ;//.replace(/'/g, "%27"); // "Greg's Matrilineal line following mtDNA back to France";
+ 3308:   currentMatrix.shortName = /*encodeURI*/( document.getElementById("newMatrixShortName").value); //.replace(/'/g, "%27"); //"Greg's mtDNA lineage";
+ 3311:   currentMatrix.description = /*encodeURI*/( document.getElementById("newMatrixDescription").value); //.replace(/'/g, "%27");; //"Greg's mtDNA lineage";
+ 3381:   currentMatrix.name = /*encodeURI*/( document.getElementById("newMatrixFullName").value) ;//.replace(/'/g, "%27"); // "Greg's Matrilineal line following mtDNA back to France";
+ 3382:   currentMatrix.shortName = /*encodeURI*/( document.getElementById("newMatrixShortName").value); //.replace(/'/g, "%27"); //"Greg's mtDNA lineage";
+ 3385:   currentMatrix.description = /*encodeURI*/( document.getElementById("newMatrixDescription").value); //.replace(/'/g, "%27");; //"Greg's mtDNA lineage";
+ 3409:   currentMatrix.matrixOtherLinks = document.getElementById("newMatrixOtherLinks").value.replace(/\n/g, " "); 
+ 3431:   let theOtherLinks  = document.getElementById("newMatrixOtherLinks").value.replace(/\n/g, " "); 
+ 4099:         thisImage.src = thisImage.src.replace(".png","True.png")
+ 4103:         thisImage.src = thisImage.src.replace("True.png",".png")
+ 4508:       birthInfo = personObj.BirthDate.replace(/-00/g,"") + "<BR/>" + personObj.BirthLocation ;
+ 4874:         let theDNAtype = allDNAtestTypes[i].type.replace("DNA","");
+ 5156:         thisTestObject["TestBin"] = thisTestObject.type.replace("DNA","Tests");
+ 5289:       let thisMatchBin = RowIDarray[1].replace("DNA","Tests");
+ 5479:         let thisTypeMini = thisType.replace("DNA","");
+ 5688:     theInnerHTML += "<TH " + colSpan + " style='padding:5px;' >" + listObj.regFields[j].replace("|BD","").replace("|B","").substring(startOfUniqueFieldName)  + "</TH>";
+ 6206:         let theDNAtype = allDNAtestTypes[i].type.replace("DNA","");
+ 6786:   currentMatrix.currentModeNum = 1.0 * thisMode.replace("toggleMode","");
+ 6799:   let thisModeNum = 1.0 * thisMode.replace("toggleMode","");
+ 7231:   let thisModeNum = 1.0 * thisMode.replace("toggleMode","");
+ 7241:         thisImage.src = thisImage.src.replace(".png","True.png")
+ 7245:         thisImage.src = thisImage.src.replace("True.png",".png")
+ 7311:   document.getElementById("TABLEinBigHeader").innerHTML = document.getElementById("TABLEinBigHeader").innerHTML.replace("2400px","").replace("</tr>", extraTR);
+ 7662:     return  liveName + ", b. " + getPrivateFieldName(personID, "BirthDate").replace("-00-00", "") + ", " + getPrivateFieldName(personID, "BirthLocation") ;
+ 7664:     return liveName + ", b. " + getPrivateFieldName(personID, "BirthDate").replace("-00-00", "") ;
+ 7700:     return  liveName + ", b. " + getPrivateFieldName(personID, "BirthDate").replace("-00-00", "") + ", " + getPrivateFieldName(personID, "BirthLocation") ;
+ 7702:     return liveName + ", b. " + getPrivateFieldName(personID, "BirthDate").replace("-00-00", "") ;
+ 7736:     return  liveName + ", b. " + getPrivateFieldName(personID, "BirthDate").replace("-00-00", "") + ", " + getPrivateFieldName(personID, "BirthLocation") + theStatus + theLink;
+ 7738:     return liveName + ",b. " + getPrivateFieldName(personID, "BirthDate").replace("-00-00", "") + theStatus + theLink;
+ 7749:     return   " b. " + getPrivateFieldName(personID, "BirthDate").replace("-00-00", "") + ", " + getPrivateFieldName(personID, "BirthLocation") ;
+ 7751:     return  " b. " + getPrivateFieldName(personID, "BirthDate").replace("-00-00", "") ;
+ 7943:             spouseFirstName = spouseFirstName.replace(/ /g, "");
+ 7944:             spouseLastName = spouseLastName.replace(/ /g, "");
+ 8277:     theText =    " d. " + PeopleCollection[personID].DeathDate.replace("-00-00", "") + ", " + PeopleCollection[personID].DeathLocation ;
+ 8279:     theText =   " d. " + PeopleCollection[personID].DeathDate.replace("-00-00", "") ;
+
+94 matches across 7 files
+
+
+Searching 16 files for "logoutOfWiki" (regex)
+
+0 matches
+
+Searching 16 files for "edit settings" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  450:                 "</B> <BR><BR><button  class='small bkgdDarkGreen' onclick=updateMatrixSettings(); class=small>Edit Settings</button>"  + 
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 6894:                 "</B> <BR><BR><button  class='small bkgdDarkGreen' onclick=updateMatrixSettings(); class=small>Edit Settings</button>"  + 
+
+2 matches across 2 files
+
+
+Searching 16 files for "currentMatrix = " (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+   78: // var currentMatrix = {name:"",shortName:"",settings:{},creationDate:"",creatorWTID:"",creatorWTNum:0,creatorName:""};
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAglobals.js:
+   39: var currentMatrix = {name:"",shortName:"", adminRole:"", adminSettings:"", settings:{LivingNames:"all",ShowLivingDates:true,ShowLivingPlaces:true,NameFormat:"LNAB",LastNameAllCaps:false},creationDate:"",creatorWTID:"",creatorWTNum:0,creatorName:""};
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+   39: // var currentMatrix = {name:"",shortName:"",settings:{},creationDate:"",creatorWTID:"",creatorWTNum:0,creatorName:""};
+
+3 matches across 3 files
+
+
+Searching 16 files for "updateCurrentMatrixSettings" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 1043:   updateCurrentMatrixSettings();
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAsettings.js:
+   18: function updateCurrentMatrixSettings() {
+
+2 matches across 2 files
+
+
+Searching 16 files for "add shared ancestor" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  159: //   "Add Shared Ancestor",
+  636:         "<TR id=addAncestorTR><TH colspan=2 align=center><button onclick='addSharedAncestor();'>Add Shared Ancestor</button></TH></TR>" + 
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAglobals.js:
+  213:   "Add Shared Ancestor",
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+  120: //   "Add Shared Ancestor",
+ 7089:         "<TR id=addAncestorTR><TH colspan=2 align=center><button onclick='addSharedAncestor();'>Add Shared Ancestor</button></TH></TR>" + 
+
+5 matches across 3 files
+
+
+Searching 16 files for "collaborator" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 1023:   currentMatrix.adminRole = TheMatrixesList.matrixList[i].adminRole; // owner / admin / collaborator / viewer
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAglobals.js:
+  226:           "<B>USERS:</B> list of WikiTree Members who have access to this GG DNA Matrix - administrators, collaborators and viewers (add/modify/remove)<BR><BR>"+
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAlists.js:
+  227:         if (currentMatrix.adminRole != "viewer" && currentMatrix.adminRole != "collaborator"){
+
+3 matches across 3 files
+
+
+Searching 16 files for "contributor" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+   76: // var matrixStatus = {loaded:false,numTesters:0,numAncestors:0,numDNAmatches:0, haveEditRights:true, numOwners:0, numAdmins: 0,  numContributors: 0,  numViewers: 0,  numWithAccess: 0};
+  441:               "<LI><B>" + matrixStatus.numContributors + "</B> Contributor" + (matrixStatus.numContributors == 1 ? "" : "s")  + (matrixStatus.numContributors == 0 ? "" : " ...   <button onclick=showListUsers('contributor'); class=small>See list</button>" ) + "</LI>" + 
+ 1013:   // matrixStatus.numContributors = 0;
+ 1137:   matrixStatus.numContributors = TheMatrixesDetails.numcontributors;
+ 1139:   matrixStatus.numWithAccess = 1.0 * matrixStatus.numAdmins + 1.0 * matrixStatus.numOwners + 1.0 * matrixStatus.numContributors + 1.0 * matrixStatus.numViewers;
+ 1192:   if (currentMatrix && currentMatrix.details && currentMatrix.details.contributorList){
+ 1193:     for (var i = 0; i < currentMatrix.details.contributorList.length; i++) {
+ 1194:       currentMatrix.details["accessList"].push( currentMatrix.details.contributorList[i]);
+ 1281:   matrixStatus.numContributors = 0;
+ 1705:   "<OPTION value=contributor "+ (accessRec.adminRole == "contributor" ? "selected":"") + " >contributor</OPTION>" +
+ 2196:         let loadOrder = [{role:"owner",desc:"My Own", count:0}, {role:"admin",desc:"Admin", count:0}, {role:"contributor",desc:"Shared", count:0}, {role:"viewer",desc:"View Only", count:0}];
+ 2551:     matrixStatus.numContributors = currentMatrix.details.numcontributors;
+ 2554:     matrixStatus.numWithAccess = matrixStatus.numOwners+ matrixStatus.numAdmins+ matrixStatus.numContributors+ matrixStatus.numViewers;
+ 2648:     matrixStatus.numContributors = currentMatrix.details.numcontributors;
+ 2651:     matrixStatus.numWithAccess = matrixStatus.numOwners+ matrixStatus.numAdmins+ matrixStatus.numContributors+ matrixStatus.numViewers;
+ 2711:       "<OPTION value=contributor>CONTRIBUTOR</OPTION>" +
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAglobals.js:
+   37: var matrixStatus = {loaded:false,numTesters:0,numAncestors:0,numDNAmatches:0, haveEditRights:true, numOwners:0, numAdmins: 0,  numContributors: 0,  numViewers: 0,  numWithAccess: 0};
+  164:       matrixStatus.numContributors = 0;
+  223: <skipped 628 characters> ...et default privacy settings<UL><LI>public: viewable but not editable</LI><LI>private: only accessible to owner and WikiTreers given permissions</LI></UL></LI><LI>Optionally add links to FTDNA project(s) and/or Free Space Page(s)</LI><LI>Optionally add WikiTreeIDs for DNA Matrix project managers and contributors</LI><LI>Q: Add yourself as DNA Tester # 1 to project? (Yes/No)</LI></UL><P><H2><B>(2) GG DNA Matrix is Loaded</B></H2><BR><IMG width=30% style='float:left; border:dashed blue;' src=/apps/clarke11007/pix/ggDNAmatrix/Tour0-HomeLoggedIn.png>" +            
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAlists.js:
+   63:     listObj.num = currentMatrix.details.numadmins + currentMatrix.details.numowners + currentMatrix.details.numcontributors + currentMatrix.details.numviewers;
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+   37: // var matrixStatus = {loaded:false,numTesters:0,numAncestors:0,numDNAmatches:0, haveEditRights:true, numOwners:0, numAdmins: 0,  numContributors: 0,  numViewers: 0,  numWithAccess: 0};
+  181: // percentOfTerminalXAncChromeFemale = []; --> same thing, for FEMALE descendants (amounts inherited are different for male and female, and not all ancestors are contributors)
+ 2877:   matrixStatus.numContributors = 0;
+ 2940:   matrixStatus.numContributors = TheMatrixesDetails.numcontributors;
+ 2942:   matrixStatus.numWithAccess = 1.0 * matrixStatus.numAdmins + 1.0 * matrixStatus.numOwners + 1.0 * matrixStatus.numContributors + 1.0 * matrixStatus.numViewers;
+ 3216:   if (currentMatrix && currentMatrix.details && currentMatrix.details.contributorList){
+ 3217:     for (var i = 0; i < currentMatrix.details.contributorList.length; i++) {
+ 3218:       currentMatrix.details["accessList"].push( currentMatrix.details.contributorList[i]);
+ 3303:   matrixStatus.numContributors = 0;
+ 3863:   "<OPTION value=contributor "+ (accessRec.adminRole == "contributor" ? "selected":"") + " >contributor</OPTION>" +
+ 5375:         let loadOrder = [{role:"owner",desc:"My Own", count:0}, {role:"admin",desc:"Admin", count:0}, {role:"contributor",desc:"Shared", count:0}, {role:"viewer",desc:"View Only", count:0}];
+ 5926:     matrixStatus.numContributors = currentMatrix.details.numcontributors;
+ 5929:     matrixStatus.numWithAccess = matrixStatus.numOwners+ matrixStatus.numAdmins+ matrixStatus.numContributors+ matrixStatus.numViewers;
+ 6023:     matrixStatus.numContributors = currentMatrix.details.numcontributors;
+ 6026:     matrixStatus.numWithAccess = matrixStatus.numOwners+ matrixStatus.numAdmins+ matrixStatus.numContributors+ matrixStatus.numViewers;
+ 6086:       "<OPTION value=contributor>CONTRIBUTOR</OPTION>" +
+ 6702:     listObj.num = currentMatrix.details.numadmins + currentMatrix.details.numowners + currentMatrix.details.numcontributors + currentMatrix.details.numviewers;
+ 6885:               "<LI><B>" + matrixStatus.numContributors + "</B> Contributor" + (matrixStatus.numContributors == 1 ? "" : "s")  + (matrixStatus.numContributors == 0 ? "" : " ...   <button onclick=showListUsers('contributor'); class=small>See list</button>" ) + "</LI>" + 
+ 8101:           // IF xAhn == ahnNum - then - we've got a match, and we should light up this terinal X Ancestor as one of his contributors
+
+59 matches across 4 files
+
+
+Searching 16 files for "ion showlistmatches" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAlists.js:
+   90: function showListMatches(showExtraIcons = true) {
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 6719: function showListMatches(showExtraIcons = true) {
+
+2 matches across 2 files
+
+
+Searching 16 files for "show extra info" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 2388:      "<P align=left><label><input onclick='showExtraMatchInfo();' type=checkbox id=showExtraMatchInfoCheckBox value=1 />show extra info</label>&nbsp;&nbsp;<label><input onclick='showExtraIcons();' type=checkbox id=showExtraIconsCheckBox value=1 "+ (listObj.extraIcons == true? "checked" : "") +" />show "+ addInfoBtn + addEditBtn+"</label></P>" ;
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 5566:      "<P align=left><label><input onclick='showExtraMatchInfo();' type=checkbox id=showExtraMatchInfoCheckBox value=1 />show extra info</label>&nbsp;&nbsp;<label><input onclick='showExtraIcons();' type=checkbox id=showExtraIconsCheckBox value=1 "+ (listObj.extraIcons == true? "checked" : "") +" />show "+ addInfoBtn + addEditBtn+"</label></P>" ;
+
+2 matches across 2 files
+
+
+Searching 16 files for "ion showListOfMatches" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 2371: function showListOfMatches( listObj ) {
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 5549: function showListOfMatches( listObj ) {
+
+2 matches across 2 files
+
+
+Searching 16 files for "change owner" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 2662:     "<H2>Change Owner</H2>" ;
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 6122:     "<H2>Change Owner</H2>" ;
+
+2 matches across 2 files
+
+
+Searching 16 files for "change owner" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 2662:     "<H2>Change Owner</H2>" ;
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 6122:     "<H2>Change Owner</H2>" ;
+
+2 matches across 2 files
+
+
+Searching 16 files for "change owner" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 2662:     "<H2>Change Owner</H2>" ;
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 6122:     "<H2>Change Owner</H2>" ;
+
+2 matches across 2 files
+
+
+Searching 16 files for "click here to choose" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  197:         // "<TR><TH colspan=2 align=center><SELECT><option value=''>Click here to choose Shared Ancestor to Edit ...... <option value=1>Greg Clarke  <option value=2>Mags Gaulden  <option value=3>Betsy Ko <option value=4>Chris Ferraiolo </SELECT></TH></TR>" + 
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  548:         "<TR><TH colspan=2 align=center><SELECT id=removeDNAtesterSELECT><option value=''>Click here to choose DNA Tester to Remove ...... ";
+  565:         "<TR><TH colspan=2 align=center><SELECT onchange='reDrawFullPedigree(0);' id=FullPedigreeSELECT><option value=''>Click here to choose DNA Tester for Pedigree Viewing ...... ";
+  598:       "<TR><TH colspan=2 align=center><SELECT  onchange='reDrawSelectPedigree(0);' id=SelectPedigreeSELECT><option value=''>Click here to choose a DNA Tester for Viewing All Their Paths to Shared Ancestors ...... ";
+  648:         "<TR><TH colspan=2 align=center><SELECT id=removeAncestorSELECT><option value=''>Click here to choose Shared Ancestor to Remove ...... ";
+  676:         "<TR><TH colspan=2 align=center><SELECT id=SelectDescendancySELECT  onchange='reDrawSelectDescendants(0);'><option value=''>Click here to choose a Shared Ancestor for Viewing All Their Paths down to DNA Testers ...... ";
+  694:         "<TR><TH colspan=2 align=center><SELECT id=newDNAmatchesPickTesterSELECT onchange='prepAddDNAmatchesInnerTable();'><option value=''>Click here to choose a DNA Tester for whom you will enter DNA Matches ...... ";
+  702:         "<TR><TH colspan=2 align=center><SELECT id=newDNAmatchesPickTestSELECT onchange='prepAddDNAmatchesInnerTable();'><option value=''>Click here to choose a specific DNA Test type from above DNA Tester ...... ";
+ 1691:         // "<TR><TH colspan=2 align=center><SELECT><option value=''>Click here to choose Shared Ancestor to Edit ...... <option value=1>Greg Clarke  <option value=2>Mags Gaulden  <option value=3>Betsy Ko <option value=4>Chris Ferraiolo </SELECT></TH></TR>" + 
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  328: //         "<TR><TH colspan=2 align=center><SELECT><option value=''>Click here to choose DNA Tester to Edit ...... <option value=1>Greg Clarke  <option value=2>Mags Gaulden  <option value=3>Betsy Ko <option value=4>Chris Ferraiolo </SELECT></TH></TR>" + 
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 3610: //         "<TR><TH colspan=2 align=center><SELECT><option value=''>Click here to choose DNA Tester to Edit ...... <option value=1>Greg Clarke  <option value=2>Mags Gaulden  <option value=3>Betsy Ko <option value=4>Chris Ferraiolo </SELECT></TH></TR>" + 
+ 3849:         // "<TR><TH colspan=2 align=center><SELECT><option value=''>Click here to choose Shared Ancestor to Edit ...... <option value=1>Greg Clarke  <option value=2>Mags Gaulden  <option value=3>Betsy Ko <option value=4>Chris Ferraiolo </SELECT></TH></TR>" + 
+ 3917:         // "<TR><TH colspan=2 align=center><SELECT><option value=''>Click here to choose Shared Ancestor to Edit ...... <option value=1>Greg Clarke  <option value=2>Mags Gaulden  <option value=3>Betsy Ko <option value=4>Chris Ferraiolo </SELECT></TH></TR>" + 
+ 6987:         "<TR><TH colspan=2 align=center><SELECT id=removeDNAtesterSELECT><option value=''>Click here to choose DNA Tester to Remove ...... ";
+ 7004:         "<TR><TH colspan=2 align=center><SELECT onchange='reDrawFullPedigree(0);' id=FullPedigreeSELECT><option value=''>Click here to choose DNA Tester for Pedigree Viewing ...... ";
+ 7051:       "<TR><TH colspan=2 align=center><SELECT  onchange='reDrawSelectPedigree(0);' id=SelectPedigreeSELECT><option value=''>Click here to choose a DNA Tester for Viewing All Their Paths to Shared Ancestors ...... ";
+ 7101:         "<TR><TH colspan=2 align=center><SELECT id=removeAncestorSELECT><option value=''>Click here to choose Shared Ancestor to Remove ...... ";
+ 7134:         "<TR><TH colspan=2 align=center><SELECT id=SelectDescendancySELECT  onchange='reDrawSelectDescendants(0);'><option value=''>Click here to choose a Shared Ancestor for Viewing All Their Paths down to DNA Testers ...... ";
+ 7152:         "<TR><TH colspan=2 align=center><SELECT id=newDNAmatchesPickTesterSELECT onchange='prepAddDNAmatchesInnerTable();'><option value=''>Click here to choose a DNA Tester for whom you will enter DNA Matches ...... ";
+ 7160:         "<TR><TH colspan=2 align=center><SELECT id=newDNAmatchesPickTestSELECT onchange='prepAddDNAmatchesInnerTable();'><option value=''>Click here to choose a specific DNA Test type from above DNA Tester ...... ";
+
+20 matches across 4 files
+
+
+Searching 16 files for "retrieveTestersAncestorsFromWikiTree" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 1160:   retrieveTestersAncestorsFromWikiTree();
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  138: async function retrieveTestersAncestorsFromWikiTree() {
+  139:   console.log("DOING retrieveTestersAncestorsFromWikiTree");
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 2957:   retrieveTestersAncestorsFromWikiTree();
+ 2973: function retrieveTestersAncestorsFromWikiTree() {
+ 2974:   console.log("DOING retrieveTestersAncestorsFromWikiTree");
+
+<untitled 2056> (isUp):
+   28: retrieveTestersAncestorsFromWikiTree
+
+7 matches across 4 files
+
+
+Searching 16 files for "updateTestersAncestors" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  162:       // once loaded, will automatically call updateTestersAncestors with results
+  183:       // once loaded, will automatically call updateTestersAncestors with results
+  235: function updateTestersAncestors( keys, theDataFromWikiTree) {
+  236:   console.log( "updateTestersAncestors", {keys}, {theDataFromWikiTree} );
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  241: 	            	updateTestersAncestors( keys, theDataFromWikiTree);
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 2999:       // once loaded, will automatically call updateTestersAncestors with results
+ 3042: function updateTestersAncestors( keys, theDataFromWikiTree) {
+ 3043:   console.log( "updateTestersAncestors", {keys}, {theDataFromWikiTree} );
+
+<untitled 2056> (isUp):
+   30: updateTestersAncestors
+
+9 matches across 4 files
+
+
+Searching 16 files for "loading = true" (regex)
+
+0 matches
+
+Searching 16 files for "loading = false" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  279:   peopleLoaderTracker.ancestors [ keys ].loading = false;
+
+1 match in 1 file
+
+
+Searching 16 files for "WarningMessagesPopup" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  375:   let loggedInAs = "<P>You are currently logged in as  <B><SPAN id=welcomeFullName>"+userFullName+"</SPAN></B> using WikiTree ID: <B>" + WikiTree_UserName1 + "</B></P><DIV id=WarningMessagesPopup style='background-color:yellow;'></DIV>";
+ 2051:   document.getElementById("WarningMessagesPopup").innerHTML = newMsg;
+ 2052:   document.getElementById("WarningMessagesPopup").style.backgroundColor = bkgdColor;
+ 2053:   document.getElementById("WarningMessagesPopup").style.color = fontColor;
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 5126:   document.getElementById("WarningMessagesPopup").innerHTML = newMsg;
+ 5127:   document.getElementById("WarningMessagesPopup").style.backgroundColor = bkgdColor;
+ 5128:   document.getElementById("WarningMessagesPopup").style.color = fontColor;
+ 6819:   let loggedInAs = "<P>You are currently logged in as  <B><SPAN id=welcomeFullName>"+userFullName+"</SPAN></B> using WikiTree ID: <B>" + WikiTree_UserName1 + "</B></P><DIV id=WarningMessagesPopup style='background-color:yellow;'></DIV>";
+
+8 matches across 2 files
+
+
+Searching 16 files for "trash" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAglobals.js:
+  160: // <a href="https://www.flaticon.com/free-icons/trash" title="trash icons">Trash icons created by Freepik - Flaticon</a>
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAlists.js:
+  118: function trashThingFromList( type, popupID) {
+  119:   console.log("trashThingFromList", {type}, {popupID});
+  236:       let trashBtn = "";
+  251: 	        trashBtn =  "<A onclick=trashThingFromList('" + starterOfFieldNames + "'," + thePopupID + ");>" + "<IMG src=https://apps.wikitree.com/apps/clarke11007/pix/ggDNAmatrix/bin.png height=18px />" +"</A>";
+  258: 	    		trashBtn = "";
+  265:       theInnerHTML += "<TD style='"+theTDstyle+"' >" + cellContents + addInfoBtn + addEditBtn + trashBtn + "</TD>";
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 5650: function trashThingFromList( type, popupID) {
+ 5651:   console.log("trashThingFromList", {type}, {popupID});
+ 5764:       let trashBtn = "";
+ 5776:         trashBtn =  "<A onclick=trashThingFromList('" + starterOfFieldNames + "'," + thePopupID + ");>" + "<IMG src=https://apps.wikitree.com/apps/clarke11007/pix/ggDNAmatrix/bin.png height=18px />" +"</A>";
+ 5780:       theInnerHTML += "<TD style='"+theTDstyle+"' >" + cellContents + addInfoBtn + addEditBtn + trashBtn + "</TD>";
+
+<untitled 2056> (isUp):
+   71: trashThingFromList
+
+17 matches across 4 files
+
+
+Searching 16 files for "ion showaddedit" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 2260: function showAddEditMatchesBetweenPairSelected(num) {
+ 2270: function showAddEditMatchesBetweenPair(pairCode) {
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 5427: function showAddEditMatchesBetweenPairSelected(num) {
+ 5437: function showAddEditMatchesBetweenPair(pairCode) {
+
+4 matches across 2 files
+
+
+Searching 16 files for "removeDNAmatch" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAlists.js:
+  131:     removeDNAmatch(popupID);
+
+1 match in 1 file
+
+
+Searching 16 files for ".splice(" (regex)
+
+Unmatched marking parenthesis ( or \(.  The error occurred while parsing the regular expression: '.splice(>>>HERE>>>'. in regular expression .splice(
+
+0 matches
+
+Searching 16 files for "\.splice\(" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  156: 	currentMatrix.details.ancestorList.splice(ancNum,1);
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 2174:       let m1 = mFull.splice(1);
+ 2175:       let n1 = nFull.splice(1);
+ 2319:                   currentMatrix.details[oldRole + "List"].splice(j,1); 
+ 2628:   let theOldAdminRecord = currentMatrix.details.adminList.splice(adminValue,1);
+ 2629:   let theOldOwnerRecord = currentMatrix.details.ownerList.splice(0,1);
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAdrawing.js:
+ 1685:             testerOrder.splice(whereIndex, 0 , theIDnum);
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAmatches.js:
+  479: 				currentMatrix.details.DNAmatchList.splice(i, 1);
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  325: 		headerMenuArray[1][6].splice(4);
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 1837:             testerOrder.splice(whereIndex, 0 , theIDnum);
+ 5244:       let m1 = mFull.splice(1);
+ 5245:       let n1 = nFull.splice(1);
+ 5906:                   currentMatrix.details[oldRole + "List"].splice(j,1); 
+ 7857:   allXAncestorsArray.splice(index, 1);
+ 8850:             currKids.Mom.splice( currKids.Mom.indexOf(currKids.Dad[j]) , 1);
+
+15 matches across 6 files
+
+
+Searching 16 files for "connectAncestorToNonWikiTreer" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  677:   DIVhtml += "<button onclick=connectAncestorToNonWikiTreer("+testerNum + "," +ahnNum+");>Connect WikiTree Ancestor to " + theTester.testerName + "</button>" + "<BR/><BR/>";
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+ 1213: async function connectAncestorToNonWikiTreer(testerNum,ahnNum) {
+ 1316:   // BASED ON LOGIC from function connectAncestorToNonWikiTreer(testerNum,ahnNum)
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 6473:   DIVhtml += "<button onclick=connectAncestorToNonWikiTreer("+testerNum + "," +ahnNum+");>Connect WikiTree Ancestor to " + theTester.testerName + "</button>" + "<BR/><BR/>";
+ 6480: async function connectAncestorToNonWikiTreer(testerNum,ahnNum) {
+ 6583:   // BASED ON LOGIC from function connectAncestorToNonWikiTreer(testerNum,ahnNum)
+
+6 matches across 3 files
+
+
+Searching 13 files for "thematrixesdetails" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  992:   TheMatrixesDetails = await retrieveFromSQL("getMatrixDetails",["ID=" + ID]);
+  993:   console.log({TheMatrixesDetails})
+  996:   matrixStatus.numTesters  = TheMatrixesDetails.numTesters;
+  997:   matrixStatus.numAncestors = TheMatrixesDetails.numAncestors;
+  998:   matrixStatus.numDNAmatches = TheMatrixesDetails.numDNAmatches;
+  999:   matrixStatus.numAdmins = TheMatrixesDetails.numadmins;
+ 1000:   matrixStatus.numOwners = TheMatrixesDetails.numowners;
+ 1001:   matrixStatus.numContributors = TheMatrixesDetails.numcontributors;
+ 1002:   matrixStatus.numViewers = TheMatrixesDetails.numviewers;
+ 1005:   currentMatrix.matrixFSP = TheMatrixesDetails.matrix.matrixFSP;
+ 1006:   currentMatrix.matrixFTDNA = TheMatrixesDetails.matrix.matrixFTDNA;
+ 1007:   currentMatrix.matrixOtherLinks = TheMatrixesDetails.matrix.matrixOtherLinks;
+ 1008:   currentMatrix.details = TheMatrixesDetails;
+ 1021:   for (var i = 0; i < TheMatrixesDetails.testerMatchList.length; i++) {
+ 1022:     let thisMatch = TheMatrixesDetails.testerMatchList[i];
+ 1026:   // for (var i = 0; i < TheMatrixesDetails.ancestorMatchList.length; i++) {
+ 1027:   //   let thisMatch = TheMatrixesDetails.ancestorMatchList[i];
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 2932:   TheMatrixesDetails = await retrieveFromSQL("getMatrixDetails",["ID=" + ID]);
+ 2933:   console.log({TheMatrixesDetails})
+ 2935:   matrixStatus.numTesters  = TheMatrixesDetails.numTesters;
+ 2936:   matrixStatus.numAncestors = TheMatrixesDetails.numAncestors;
+ 2937:   matrixStatus.numDNAmatches = TheMatrixesDetails.numDNAmatches;
+ 2938:   matrixStatus.numAdmins = TheMatrixesDetails.numadmins;
+ 2939:   matrixStatus.numOwners = TheMatrixesDetails.numowners;
+ 2940:   matrixStatus.numContributors = TheMatrixesDetails.numcontributors;
+ 2941:   matrixStatus.numViewers = TheMatrixesDetails.numviewers;
+ 2944:   currentMatrix.matrixFSP = TheMatrixesDetails.matrix.matrixFSP;
+ 2945:   currentMatrix.matrixFTDNA = TheMatrixesDetails.matrix.matrixFTDNA;
+ 2946:   currentMatrix.matrixOtherLinks = TheMatrixesDetails.matrix.matrixOtherLinks;
+ 2947:   currentMatrix.details = TheMatrixesDetails;
+ 2959:   for (var i = 0; i < TheMatrixesDetails.testerMatchList.length; i++) {
+ 2960:     let thisMatch = TheMatrixesDetails.testerMatchList[i];
+
+32 matches across 2 files
+
+
+Searching 13 files for "currentMatrix.details =" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 1008:   currentMatrix.details = TheMatrixesDetails;
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 2947:   currentMatrix.details = TheMatrixesDetails;
+
+2 matches across 2 files
+
+
+Searching 13 files for "8c" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  112: //       {id2:8.3, idTag:"8c", type:"yDNA", name:"Family Tree DNA - 111 marker  - Y DNA"} , 
+  135: //       "8c" : {id2:8.3, idTag:"8c", type:"yDNA", name:"Family Tree DNA - 111 marker "} , 
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAglobals.js:
+   79:       {id2:8.3, idTag:"8c", type:"yDNA", name:"Family Tree DNA - 111 marker  - Y DNA"} , 
+  102:       "8c" : {id2:8.3, idTag:"8c", type:"yDNA", name:"Family Tree DNA - 111 marker "} , 
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAmatches.js:
+   17:   dmTestTag       varchar(5)  e.g. 1,2, 8a, 8c
+   54:             dmTestTag: "8c" , 
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  461:         <path d="M16.19 2H7.81C4.17 2 2 4.17 2 7.81V16.18C2 19.83 4.17 22 7.81 22H16.18C19.82 22 21.99 19.83 21.99 16.19V7.81C22 4.17 19.83 2 16.19 2ZM15.36 14.3C15.65 14.59 15.65 15.07 15.36 15.36C15.21 15.51 15.02 15.58 14.83 15.58C14.64 15.58 14.45 15.51 14.3 15.36L12 13.06L9.7 15.36C9.55 15.51 9.36 15.58 9.17 15.58C8.98 15.58 8.79 15.51 8.64 15.36C8.35 15.07 8.35 14.59 8.64 14.3L10.94 12L8.64 9.7C8.35 9.41 8.35 8.93 8.64 8.64C8.93 8.35 9.41 8.35 9.7 8.64L12 10.94L14.3 8.64C14.59 8.35 15.07 8.35 15.36 8.64C15.65 8.93 15.65 9.41 15.36 9.7L13.06 12L15.36 14.3Z" fill="red"></path>
+  593:     <path d="M16.19 2H7.81C4.17 2 2 4.17 2 7.81V16.18C2 19.83 4.17 22 7.81 22H16.18C19.82 22 21.99 19.83 21.99 16.19V7.81C22 4.17 19.83 2 16.19 2ZM15.36 14.3C15.65 14.59 15.65 15.07 15.36 15.36C15.21 15.51 15.02 15.58 14.83 15.58C14.64 15.58 14.45 15.51 14.3 15.36L12 13.06L9.7 15.36C9.55 15.51 9.36 15.58 9.17 15.58C8.98 15.58 8.79 15.51 8.64 15.36C8.35 15.07 8.35 14.59 8.64 14.3L10.94 12L8.64 9.7C8.35 9.41 8.35 8.93 8.64 8.64C8.93 8.35 9.41 8.35 9.7 8.64L12 10.94L14.3 8.64C14.59 8.35 15.07 8.35 15.36 8.64C15.65 8.93 15.65 9.41 15.36 9.7L13.06 12L15.36 14.3Z" fill="red"></path>
+  627:     <path d="M16.19 2H7.81C4.17 2 2 4.17 2 7.81V16.18C2 19.83 4.17 22 7.81 22H16.18C19.82 22 21.99 19.83 21.99 16.19V7.81C22 4.17 19.83 2 16.19 2ZM15.36 14.3C15.65 14.59 15.65 15.07 15.36 15.36C15.21 15.51 15.02 15.58 14.83 15.58C14.64 15.58 14.45 15.51 14.3 15.36L12 13.06L9.7 15.36C9.55 15.51 9.36 15.58 9.17 15.58C8.98 15.58 8.79 15.51 8.64 15.36C8.35 15.07 8.35 14.59 8.64 14.3L10.94 12L8.64 9.7C8.35 9.41 8.35 8.93 8.64 8.64C8.93 8.35 9.41 8.35 9.7 8.64L12 10.94L14.3 8.64C14.59 8.35 15.07 8.35 15.36 8.64C15.65 8.93 15.65 9.41 15.36 9.7L13.06 12L15.36 14.3Z" fill="red"></path>
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+   73: //       {id2:8.3, idTag:"8c", type:"yDNA", name:"Family Tree DNA - 111 marker  - Y DNA"} , 
+   96: //       "8c" : {id2:8.3, idTag:"8c", type:"yDNA", name:"Family Tree DNA - 111 marker "} , 
+
+23 matches across 5 files
+
+
+Searching 12 files for "getpeople" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  304:   let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+  528:   // let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 1717:     let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 1740:     let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 1752:   let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 2256:     let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  151:   // the standard loadInfoFromWikiTree call (using getPeople) for regular WikiTree members who are DNA Testers
+  166:         await loadInfoFromWikiTree('getPeople',thisTester.testerWTID,  'ancestors');
+  188:         let theInfo = await loadInfoFromWikiTree('getPeople',thisAncestor.ancestorWTID,  'person');
+  485:   let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+  637:   let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+  776:   // let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 1245:   let theAncestors = await loadInfoFromWikiTree( 'getPeople', theWTID,  'ancestors4NonWT');
+ 1350:   let theAncestors = await loadInfoFromWikiTree( 'getPeople', theWTID,  'ancestors4NonWT');
+ 1450:   let theAncestors = await loadInfoFromWikiTree( 'getPeople', theWTID,  'ancestors4NonWT');
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+  187: // AUGUST 2023 --> change API calls from a series of getDescendants to just TWO getPeople calls - one to go UP the tree (ancestors:), 
+  188: // and most importantly, and affecting this file in particular, replace the multitude of getDescendant calls to a single getPeople, with repeated calls if the # returned is 1000, starting at 1001, and so on ...
+ 2998:         loadInfoFromWikiTree('getPeople',thisTester.testerWTID,  'ancestors');
+ 4127:     let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 4150:     let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 4162:   let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 4367:   let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 4576:   let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 4715:   let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 4854:   // let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 4990:   // let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 5983:     let responsePerson = await loadInfoFromWikiTree("getPeople",WTID,"person");
+ 6493:   let theAncestors = await loadInfoFromWikiTree( 'getPeople', theWTID,  'ancestors4NonWT');
+ 6589:   let theAncestors = await loadInfoFromWikiTree( 'getPeople', theWTID,  'ancestors4NonWT');
+ 7517: //   var RelativesOfCentralPersonsNeeded = "getPeopleAncestors";
+
+30 matches across 4 files
+
+
+Searching 13 files for "api.php" (regex)
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+   95: 	var API_URL = 'https://api.wikitree.com/api.php';
+  146: 			url = `https://api.wikitree.com/api.php?appId=ggDNA&action=getPeople&resolveRedirect=1&fields=Id,Name,RealName,LastNameAtBirth,Derived.BirthNamePrivate,Derived.ShortName,LastNameCurrent,Derived.LongNamePrivate&keys=` + WTID;// wikitree.session.user_id;
+  147: 			// url = `https://api.wikitree.com/api.php?appId=ggDNA&action=getProfile&resolveRedirect=1&fields=Id,Name,RealName,LastNameAtBirth,Derived.BirthNamePrivate&key=` + WTID;// wikitree.session.user_id;
+  202: 				url = `https://api.wikitree.com/api.php?appId=ggDNA&action=` + action + `&resolveRedirect=1&fields=` + fieldList + `&keys=` + keys;// wikitree.session.user_id;
+  205: 					url = `https://api.wikitree.com/api.php?appId=ggDNA&action=` + action + `&resolveRedirect=1` + `&key=` + keys;// wikitree.session.user_id;
+  210: 					url = `https://api.wikitree.com/api.php?appId=ggDNA&action=` + action + `&resolveRedirect=1&fields=` + fieldList + `&ancestors=10` + `&keys=` + keys;// wikitree.session.user_id;
+  318: 		headerMenuArray[0][3] = "https://api.wikitree.com/api.php?appId=ggDNA&action=clientLogin&returnURL=https://apps.wikitree.com/apps/clarke11007/apps/ggDNAmatrix.php";
+  552: 	    <form action="https://api.wikitree.com/api.php" method="POST">
+
+~/Sites/WTapps/js/customVars_ggDNAmatrix.js:
+   76: 				 ["Force logout", "URL", "https://api.wikitree.com/api.php?action=clientLogin&doLogout=1&returnURL=https://apps.wikitree.com/apps/clarke11007/apps/ggDNAmatrix.php", "Force app to logout of server", false] ,
+
+9 matches across 2 files
+
+
+Searching 13 files for "makedragg" (regex)
+
+0 matches
+
+Searching 13 files for "draggable" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  296:   // $("#popupDIV").draggable();
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  460: 	<div id="settingsPod" draggable=true class="ui-draggable ui-draggable-handle popup pop-up" style="display: none; position:absolute ; right:400px; width: fit-content; background-color: aliceblue; border: 4px solid darkgreen; border-radius: 15px; padding: 15px;"><span style="color:red; position:absolute; top:-0.2em; right:-0.0em; cursor:pointer;"><a onclick="toggleDIV(... <skipped 112 characters> ...
+  588: 	<div id="mydiv" draggable="true" style="display: none; position: fixed; left: 20px; background-color: rgb(249, 249, 249); min-width:270px; border: 4px solid darkgreen; border-radius: 15px; padding: 15px; z-index: 100000;" class="ui-draggable ui-draggable-handle popup pop-up">
+  621: 	<div id="matchesDIV" draggable="true" style="display: none; position: fixed; left: 20px; background-color: rgb(249, 249, 249); border: 4px solid darkgreen; border-radius: 15px; padding: 15px; z-index: 100000;" class="ui-draggable ui-draggable-handle popup pop-up">
+
+~/Sites/WTapps/css/ggDNAmatrix.css:
+   48: ui-draggable 
+   49: ui-draggable-handle 
+   67: .ui-draggable {
+   75: .ui-draggable:active {
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 7333:   // $("#popupDIV").draggable();
+
+15 matches across 4 files
+
+
+Searching 13 files for "ion closefloater" (regex)
+
+0 matches
+
+Searching 13 files for "keyup" (regex)
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  304: 			$(document).keyup(function(e) {
+
+1 match in 1 file
+
+
+Searching 13 files for "escapeFunction" (regex)
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  307: 		        escapeFunction();
+
+1 match in 1 file
+
+
+Searching 13 files for "escapeFunction" (regex)
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  307: 		        escapeFunction();
+
+1 match in 1 file
+
+
+Searching 13 files for "ion hide" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  222: function hideMCard() {
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+  203: function hideMCard() {
+ 8299: function hideShowAncestorNote() {
+ 8310: function hideShowXMatchNote() {
+
+4 matches across 2 files
+
+
+Searching 13 files for "ion toggle" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  340: function toggleMode( thisMode ) {
+  766: function toggleMode4Tour( thisMode ) {
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAdrawing.js:
+  334: function toggleTesterEye ( ID ) {
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  431: function toggleNewTesterRows(isWikiTree = true) {
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+  375: function toggleTesterEye ( ID ) {
+ 4118: function toggleNewTesterRows(isWikiTree = true) {
+ 6784: function toggleMode( thisMode ) {
+ 7229: function toggleMode4Tour( thisMode ) {
+ 7490: function toggleDNAtype()  { condLog("function toggleDNAtype(");
+
+10 matches across 4 files
+
+
+Searching 14 files for "closeFloater" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  284:   closeFloater();
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  574: 				<div align=left width=1 id=xxx onclick='closeFloater();' style='background-color: red; display:inline-block; font-family: sans-serif;'>&nbsp;x&nbsp;</div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+~/Sites/WTapps/js/WikiAppFunctions.js:
+   18: 	closeFloater();
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 7324:   closeFloater();
+
+4 matches across 4 files
+
+
+Searching 14 files for "ion closeFloater" (regex)
+
+0 matches
+
+Searching 15 files for "closeFloater" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  284:   closeFloater();
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  574: 				<div align=left width=1 id=xxx onclick='closeFloater();' style='background-color: red; display:inline-block; font-family: sans-serif;'>&nbsp;x&nbsp;</div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+~/Sites/WTapps/js/WikiAppFunctions.js:
+   18: 	closeFloater();
+
+~/Sites/WTapps/js/WikiDisplayFunctions.js:
+  103: function closeFloater() {document.getElementById('mydiv').className = 'popupBox';document.getElementById('mydiv').style.display = 'none'; hideMCard(); }
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 7324:   closeFloater();
+
+5 matches across 5 files
+
+
+Searching 15 files for "escape now" (regex)
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  306: 		        console.log("ESCAPE NOW!!!");
+
+1 match in 1 file
+
+
+Searching 15 files for "escapeFunction" (regex)
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  307: 		        escapeFunction();
+
+~/Sites/WTapps/js/WikiAppFunctions.js:
+   17: function escapeFunction() {
+
+2 matches across 2 files
+
+
+Searching 15 files for "escapeFunction" (regex)
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  307: 		        escapeFunction();
+
+~/Sites/WTapps/js/WikiAppFunctions.js:
+   17: function escapeFunction() {
+
+2 matches across 2 files
+
+
+Searching 15 files for "update dna tester" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  550:         "<TR id=saveDNAtesterTR  style='display:none;' ><TH colspan=2 align=center><button class='bkgdDarkGreen' onclick='saveDNAtesterNow();'>Update DNA Tester</button></TH></TR>" + 
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+ 1021:     document.getElementById("ggDNAmatrixExplainerH1").innerHTML = "Update DNA Tester";
+ 1023:     document.getElementById("addDNAtesterButton").innerText = "Update DNA Tester";
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 6231:     document.getElementById("ggDNAmatrixExplainerH1").innerHTML = "Update DNA Tester";
+ 6233:     document.getElementById("addDNAtesterButton").innerText = "Update DNA Tester";
+ 6973:         "<TR id=saveDNAtesterTR  style='display:none;' ><TH colspan=2 align=center><button class='bkgdDarkGreen' onclick='saveDNAtesterNow();'>Update DNA Tester</button></TH></TR>" + 
+
+6 matches across 3 files
+
+
+Searching 15 files for "ion findNonWTancestorWithAhnNum" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  643: function findNonWTancestorWithAhnNum(testerNum, ahnNum) {
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 6439: function findNonWTancestorWithAhnNum(testerNum, ahnNum) {
+
+2 matches across 2 files
+
+
+Searching 15 files for "peopleloadertracker" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAglobals.js:
+   12: var peopleLoaderTracker = {ancestors:{},ancestors4NonWT:{},testers:{},matches:{},gateways:{}}; // Object used to keep track of people  being loaded for a matrix so that the LOADING message can be correctly adjusted
+  165:       peopleLoaderTracker = {ancestors:{},ancestors4NonWT:{},testers:{},matches:{},gateways:{}};
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  310:   peopleLoaderTracker.ancestors [ keys ].loading = false;
+  311:   console.log({peopleLoaderTracker});
+  372:   peopleLoaderTracker.ancestors [ keys ].loading = false;
+  373:   console.log({peopleLoaderTracker});
+ 1750:   peopleLoaderTracker.ancestors4NonWT [ theWTID ].loading = false;
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  207: 					// peopleLoaderTracker = {ancestors:{},testers:{},matches:{},gateways:{}};
+  208: 					peopleLoaderTracker[requestType] [ keys ] = {loading:true};
+
+9 matches across 3 files
+
+
+Searching 15 files for "connect to other" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+ 1171:           "<HR><DIV align=center><B>ADD / UPDATE LINKS to ANCESTORS on WIKITREE to CONNECT to Other testers and Shared Ancestors</B><BR><BR>" + 
+ 1275:           "<HR><DIV align=center><B>ADD / UPDATE LINKS to ANCESTORS on WIKITREE to CONNECT to Other testers and Shared Ancestors</B><BR><BR>" + 
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 6278:           "<HR><DIV align=center><B>ADD / UPDATE LINKS to ANCESTORS on WIKITREE to CONNECT to Other testers and Shared Ancestors</B><BR><BR>" + 
+
+3 matches across 2 files
+
+
+Searching 15 files for "copy.*edit" (regex)
+
+0 matches
+
+Searching 15 files for "edit.*copy" (regex)
+
+0 matches
+
+Searching 15 files for "edit.*icon" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAlists.js:
+  251:                 addEditBtn =  "<A onclick=editThingFromList('" + starterOfFieldNames + "'," + thePopupID + ");>" + "<IMG src=https://www.wikitree.com/images/icons/icon-edit.svg height=18px />" +"</A>";
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAmatches.js:
+  495:   addEditBtn =   "<IMG src=https://www.wikitree.com/images/icons/icon-edit.svg height=18px />";
+  497:   // addEditBtn =  "<A onclick=editThingFromList('" + starterOfFieldNames + "'," + thePopupID + ");>" + "<IMG src=https://www.wikitree.com/images/icons/icon-edit.svg height=18px />" +"</A>";
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 5558:   addEditBtn =   "<IMG src=https://www.wikitree.com/images/icons/icon-edit.svg height=18px />";
+ 5560:   // addEditBtn =  "<A onclick=editThingFromList('" + starterOfFieldNames + "'," + thePopupID + ");>" + "<IMG src=https://www.wikitree.com/images/icons/icon-edit.svg height=18px />" +"</A>";
+ 5775:         addEditBtn =  "<A onclick=editThingFromList('" + starterOfFieldNames + "'," + thePopupID + ");>" + "<IMG src=https://www.wikitree.com/images/icons/icon-edit.svg height=18px />" +"</A>";
+
+6 matches across 3 files
+
+
+Searching 15 files for "appId" (regex)
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  146: 			url = `https://api.wikitree.com/api.php?appId=ggDNA&action=getPeople&resolveRedirect=1&fields=Id,Name,RealName,LastNameAtBirth,Derived.BirthNamePrivate,Derived.ShortName,LastNameCurrent,Derived.LongNamePrivate&keys=` + WTID;// wikitree.session.user_id;
+  147: 			// url = `https://api.wikitree.com/api.php?appId=ggDNA&action=getProfile&resolveRedirect=1&fields=Id,Name,RealName,LastNameAtBirth,Derived.BirthNamePrivate&key=` + WTID;// wikitree.session.user_id;
+  202: 				url = `https://api.wikitree.com/api.php?appId=ggDNA&action=` + action + `&resolveRedirect=1&fields=` + fieldList + `&keys=` + keys;// wikitree.session.user_id;
+  205: 					url = `https://api.wikitree.com/api.php?appId=ggDNA&action=` + action + `&resolveRedirect=1` + `&key=` + keys;// wikitree.session.user_id;
+  210: 					url = `https://api.wikitree.com/api.php?appId=ggDNA&action=` + action + `&resolveRedirect=1&fields=` + fieldList + `&ancestors=10` + `&keys=` + keys;// wikitree.session.user_id;
+  321: 		headerMenuArray[0][3] = "https://api.wikitree.com/api.php?appId=ggDNA&action=clientLogin&returnURL=https://apps.wikitree.com/apps/clarke11007/apps/ggDNAmatrix.php";
+
+~/Sites/WTapps/js/WikiAppFunctions.js:
+  312: 		var appID = lilAppName.replace("-","");
+  341: 					miniItem[2] = miniItem[2].replace("APP_ID", appID);
+
+~/Sites/WTapps/js/customVars_ggDNAmatrix.js:
+    5: var appID = "ggDNAmatrix";
+
+9 matches across 3 files
+
+
+Searching 15 files for "updateWTtesterAncestors" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  321: function updateWTtesterAncestors( keys, theDataFromWikiTree) {
+  323:   console.log( "updateWTtesterAncestors", {keys}, {theDataFromWikiTree} );
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  243: 	            	updateWTtesterAncestors( keys, theDataFromWikiTree);
+
+3 matches across 2 files
+
+
+Searching 15 files for "testerMatrixID" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+   16: // TESTERS are in the testers table - testerMatrixID
+
+1 match in 1 file
+
+
+Searching 15 files for "removeTesterMatch" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+   34: //          --> OR by retrieveFromSQL("removeTesterMatch") IN : function connectAncestorToWTtester(testerNum,ahnNum)
+ 1601:     await retrieveFromSQL("removeTesterMatch", ["mID=" + currentMatrix.matrixID, "tID=" + testerNum, "WTID=" + theWTID ,"ahnNum=" + ahnNum ]);
+
+2 matches in 1 file
+
+
+Searching 15 files for "splice" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+    7: //			--> updated by adding (push) or removing (splice) an extry to the Array
+  156: 	currentMatrix.details.ancestorList.splice(ancNum,1);
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 2050:       let m1 = mFull.splice(1);
+ 2051:       let n1 = nFull.splice(1);
+ 2194:                   // SPLICE that old one off
+ 2195:                   currentMatrix.details[oldRole + "List"].splice(j,1); 
+ 2504:   let theOldAdminRecord = currentMatrix.details.adminList.splice(adminValue,1);
+ 2505:   let theOldOwnerRecord = currentMatrix.details.ownerList.splice(0,1);
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAdrawing.js:
+ 1685:             testerOrder.splice(whereIndex, 0 , theIDnum);
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAmatches.js:
+  392:                   currentMatrix.details.DNAmatchList.splice(j,1); // REMOVE the Null Record from the DNAmatchList
+  710: 				currentMatrix.details.DNAmatchList.splice(i, 1);
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+    7: //			--> updated by adding (push) or removing (splice) an extry to the Array
+   31: //      --> updated by adding (push) or removing (splice) an extry to the Array
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+  310: 		headerMenuArray[1][6].splice(4);
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 1837:             testerOrder.splice(whereIndex, 0 , theIDnum);
+ 5244:       let m1 = mFull.splice(1);
+ 5245:       let n1 = nFull.splice(1);
+ 5905:                   // SPLICE that old one off
+ 5906:                   currentMatrix.details[oldRole + "List"].splice(j,1); 
+ 7857:   allXAncestorsArray.splice(index, 1);
+ 8848:           // console.log("CurrKidsMOM before splice :" , currKids.Mom , "DAD:", currKids.Dad);
+ 8850:             currKids.Mom.splice( currKids.Mom.indexOf(currKids.Dad[j]) , 1);
+ 8852:           // console.log("CurrKidsMOM after splice :" , currKids.Mom );
+
+23 matches across 7 files
+
+
+Searching 15 files for "updateTesterMatch" (regex)
+
+0 matches
+
+Searching 15 files for "enterWikITreeIDforAncestorDIV" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  798:   document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid orange 5px; border-radius:30px;";
+  799:   document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = DIVhtml;
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+ 1159:   let theDIV = document.getElementById("enterWikITreeIDforAncestorDIV");
+ 1176:   document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid orange 5px; border-radius:30px;";
+ 1177:   document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = DIVhtml;
+ 1300:           </TABLE><BR><DIV id=enterWikITreeIDforAncestorDIV></DIV>`;
+ 1417:           </TABLE><BR><DIV id=enterWikITreeIDforAncestorDIV></DIV>`;
+ 1544:   document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid orange 5px; border-radius:30px;";
+ 1545:   document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = DIVhtml;
+ 1611:   document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid lime 5px; border-radius:30px;";
+ 1612:   // document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = DIVhtml;
+ 1639:   document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid black 5px; border-radius:5px; background-color:orange; color:white;";
+ 1640:   document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = "PLEASE WAIT: Loading WikiTree profile .... " ;
+ 1650:     document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid black 5px; border-radius:5px; background-color:red; color:white;";
+ 1651:     document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = "ERROR: Could not find WikiTree profile :  " + theWTID + "<BR><BR>Please try again.";
+ 1723:     document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid black 5px; border-radius:5px; background-color:darkgreen; color:white;";
+ 1724:     document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = "Successfully added " + theWTID ;
+ 1756:   document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid lime 5px; border-radius:30px;";
+ 1757:   // document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = DIVhtml;
+ 1766:   document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid black 5px; border-radius:5px; background-color:orange; color:white;";
+ 1767:   document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = "PLEASE WAIT: Loading WikiTree profile .... " ;
+ 1778:     document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid black 5px; border-radius:5px; background-color:red; color:white;";
+ 1779:     document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = "ERROR: Could not find WikiTree profile :  " + theWTID + "<BR><BR>Please try again.";
+ 1852:     document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid black 5px; border-radius:5px; background-color:darkgreen; color:white;";
+ 1853:     document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = "Successfully added " + theWTID ;
+ 1887:   // document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid lime 5px; border-radius:30px;";
+ 1888:   // document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = DIVhtml;
+ 1905:     // document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid black 5px; border-radius:5px; background-color:red; color:white;";
+ 1906:     // document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = "ERROR: Could not find WikiTree profile :  " + theWTID + "<BR><BR>Please try again.";
+ 1976:     // document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid black 5px; border-radius:5px; background-color:darkgreen; color:white;";
+ 1977:     // document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = "Successfully added " + theWTID ;
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 6326:           </TABLE><BR><DIV id=enterWikITreeIDforAncestorDIV></DIV>`;
+ 6475:   document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid orange 5px; border-radius:30px;";
+ 6476:   document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = DIVhtml;
+ 6483:   document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid lime 5px; border-radius:30px;";
+ 6484:   // document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = DIVhtml;
+ 6501:     document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid black 5px; border-radius:5px; background-color:red; color:white;";
+ 6502:     document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = "ERROR: Could not find WikiTree profile :  " + theWTID + "<BR><BR>Please try again.";
+ 6570:     document.getElementById('enterWikITreeIDforAncestorDIV').style = "border: solid black 5px; border-radius:5px; background-color:darkgreen; color:white;";
+ 6571:     document.getElementById('enterWikITreeIDforAncestorDIV').innerHTML = "Successfully added " + theWTID ;
+
+40 matches across 3 files
+
+
+Searching 15 files for "ion showlisttesters" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAlists.js:
+   23: function showListTesters() {
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 6665: function showListTesters() {
+
+2 matches across 2 files
+
+
+Searching 15 files for "ion calculate" (regex)
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 7401: function calculateXChrsFromMom( momsArray) {
+
+1 match in 1 file
+
+
+Searching 15 files for "ion calc" (regex)
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 7401: function calculateXChrsFromMom( momsArray) {
+
+1 match in 1 file
+
+
+Searching 15 files for "ion connect" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+   33: //        --> HANDLED BY retrieveFromSQL("addTesterMatch") IN : function connectAncestorToWTtester(testerNum,ahnNum)  OR connectAncestorToNonWikiTreer(testerNum,ahnNum) OR 
+   34: //          --> OR by retrieveFromSQL("removeTesterMatch") IN : function connectAncestorToWTtester(testerNum,ahnNum)
+ 1605: async function connectAncestorToWTtester(testerNum,ahnNum) {
+ 1752: async function connectAncestorToNonWikiTreer(testerNum,ahnNum) {
+ 1882: async function connectAncestorToNonWikiTreerAfterLoad(testerNum,ahnNum, theWTID) {
+ 1989: async function connectTesterMatchOnLoadingMatrix(testerNum,ahnNum, theWTID ) {
+ 1990:   // BASED ON LOGIC from function connectAncestorToNonWikiTreer(testerNum,ahnNum)
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 6480: async function connectAncestorToNonWikiTreer(testerNum,ahnNum) {
+ 6582: async function connectTesterMatchOnLoadingMatrix(testerNum,ahnNum, theWTID ) {
+ 6583:   // BASED ON LOGIC from function connectAncestorToNonWikiTreer(testerNum,ahnNum)
+
+10 matches across 2 files
+
+
+Searching 15 files for ""T" \+" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAdrawing.js:
+  382:     theID = "T" + theID;
+ 1617:           theIDnum = "T" + currentMatrix.details.testerList[tNum].testerID;
+ 1656:         theIDnum = "T" + theBlob.testerID;
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  257: 	      currentMatrix.testerCrossReference[ thisTester.testerWTID ] = {i:i, ID:thisTester.testerID , WTID:thisTester.testerWTID , WTnum:"T" + thisTester.testerID  };
+  258: 	      currentMatrix.testerCrossReference[ thisTester.testerWTNum ] = {i:i, ID:thisTester.testerID , WTID:thisTester.testerWTID , WTnum:"T" + thisTester.testerID  };
+  259: 	      currentMatrix.testerCrossReference[ "T" + thisTester.testerID ] = {i:i, ID:thisTester.testerID , WTID:thisTester.testerWTID , WTnum:"T" + thisTester.testerID  };
+  272:   theTesterRecord.Id = "T" + thisTester.testerID;
+ 1665:     testerAhnentafels[testerIndex] = ["T" + testerNum, "T" + testerNum];
+ 1714:   let thisTester = thePeopleList["T" + testerNum];
+ 1793:     testerAhnentafels[testerIndex] = ["T" + testerNum, "T" + testerNum];
+ 1843:   let thisTester = thePeopleList["T" + testerNum];
+ 1920:     testerAhnentafels[testerIndex] = ["T" + testerNum, "T" + testerNum];
+ 1967:   let thisTester = thePeopleList["T" + testerNum];
+ 2021:     testerAhnentafels[testerIndex] = ["T" + testerNum, "T" + testerNum];
+ 2068:   let thisTester = thePeopleList["T" + testerNum];
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+  438:     theID = "T" + theID;
+ 1769:           theIDnum = "T" + currentMatrix.details.testerList[tNum].testerID;
+ 1808:         theIDnum = "T" + theBlob.testerID;
+ 2986:       currentMatrix.testerCrossReference[ thisTester.testerWTID ] = {i:i, ID:thisTester.testerID , WTID:thisTester.testerWTID , WTnum:"T" + thisTester.testerID  };
+ 2987:       currentMatrix.testerCrossReference[ thisTester.testerWTNum ] = {i:i, ID:thisTester.testerID , WTID:thisTester.testerWTID , WTnum:"T" + thisTester.testerID  };
+ 2988:       currentMatrix.testerCrossReference[ "T" + thisTester.testerID ] = {i:i, ID:thisTester.testerID , WTID:thisTester.testerWTID , WTnum:"T" + thisTester.testerID  };
+ 3028:   theTesterRecord.Id = "T" + thisTester.testerID;
+ 6516:     testerAhnentafels[testerIndex] = ["T" + testerNum, "T" + testerNum];
+ 6563:   let thisTester = thePeopleList["T" + testerNum];
+ 6609:     testerAhnentafels[testerIndex] = ["T" + testerNum, "T" + testerNum];
+ 6656:   let thisTester = thePeopleList["T" + testerNum];
+
+34 matches across 3 files
+
+
+Searching 15 files for "function addNonWikiTree" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+  264: function addNonWikiTreeTesterToPeopleList(thisTester) {
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 3020: function addNonWikiTreeTesterToPeopleList(thisTester) {
+
+2 matches across 2 files
+
+
+Searching 15 files for "ion updateAhnenArray" (regex)
+
+0 matches
+
+Searching 15 files for "updateAhnenArray" (regex)
+
+0 matches
+
+Searching 15 files for "updateAhn" (regex)
+
+0 matches
+
+Searching 15 files for "updateAhn" (regex)
+
+0 matches
+
+Searching 15 files for "this shared ancestor" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  125:    let contentHTML = "<H2>Are you SURE you want to Remove this Shared Ancestor ?</H2>" +         
+  128:         "<P align=center><button onclick='removeAncestorNow("+ testerValue + ");'>YES - Please Remove this Shared Ancestor - "+ testerName + "</button> </P>" + 
+  139:    let contentHTML = "<H2>Are you REALLY REALLY SURE you want to Remove this Shared Ancestor ?</H2>" +         
+  141:         "<BR/><BR/><BR/><P align=center><button onclick='removeAncestorRightNow(" + ancNum + ");'>YES - I'm DEFINITELY Sure - Please Remove this Shared Ancestor - "+ ancName + "</button> </P>" + 
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+  656:         "<TR style='display:none;' class=NEWonWTreeRow><TH colspan=2 align=center><button id=editAncestorButton class='small' onclick='editAncestor();'>Edit This Shared Ancestor</button></TH></TR>" + 
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAdrawing.js:
+ 2402:       document.getElementById("demoDisplayMessageSPAN").innerText = "This Shared Ancestor does not connect to any DNA Testers currently entered in this Genetic Genealogy DNA Matrix.";
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 2844:       document.getElementById("demoDisplayMessageSPAN").innerText = "This Shared Ancestor does not connect to any DNA Testers currently entered in this Genetic Genealogy DNA Matrix.";
+ 3768:    let contentHTML = "<H2>Are you SURE you want to Remove this Shared Ancestor ?</H2>" +         
+ 3771:         "<P align=center><button onclick='removeAncestorNow("+ testerValue + ");'>YES - Please Remove this Shared Ancestor - "+ testerName + "</button> </P>" + 
+ 3782:    let contentHTML = "<H2>Are you REALLY REALLY SURE you want to Remove this Shared Ancestor ?</H2>" +         
+ 3784:         "<BR/><BR/><BR/><P align=center><button onclick='removeAncestorRightNow(" + ancNum + ");'>YES - I'm DEFINITELY Sure - Please Remove this Shared Ancestor - "+ ancName + "</button> </P>" + 
+
+11 matches across 4 files
+
+
+Searching 15 files for "this shared ancestor does not connect" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAdrawing.js:
+ 2402:       document.getElementById("demoDisplayMessageSPAN").innerText = "This Shared Ancestor does not connect to any DNA Testers currently entered in this Genetic Genealogy DNA Matrix.";
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 2844:       document.getElementById("demoDisplayMessageSPAN").innerText = "This Shared Ancestor does not connect to any DNA Testers currently entered in this Genetic Genealogy DNA Matrix.";
+
+2 matches across 2 files
+
+
+Searching 15 files for "numtesterMatches" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAmatches.js:
+   85:     "numTesterMatches": 3
+
+1 match in 1 file
+
+
+Searching 15 files for "testerMatchList" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 1040:   for (var i = 0; i < TheMatrixesDetails.testerMatchList.length; i++) {
+ 1043:     let thisMatch = TheMatrixesDetails.testerMatchList[i];
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAmatches.js:
+   64:     "testerMatchList": [ {}    ],
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAtesters.js:
+   24: // TESTERMATCHES are stored in currentMatrix.details.testerMatchList
+   30: //    * currentMatrix.details.testerMatchList  (Array)
+  230:   for (var i = 0; i < currentMatrix.details.testerMatchList.length; i++) {
+  234:   	let thisTesterMatch = currentMatrix.details.testerMatchList[i];
+ 1220:     for (var i = 0; i < currentMatrix.details.testerMatchList.length; i++) {
+ 1221:       let thisMatch = currentMatrix.details.testerMatchList[i];
+ 1634:     for (var i =currentMatrix.details.testerMatchList.length - 1; i >= 0; i--) {
+ 1635:       let thisMatch = currentMatrix.details.testerMatchList[i];
+ 1637:         currentMatrix.details.testerMatchList.splice(i,1);
+ 1737:   currentMatrix.details.testerMatchList.push({tmID:0, tmMatrixID:currentMatrix.matrixID, tmAncestorWTNum:theAncestorWTNum, tmAncestorWTID:theWTID, tmTesterID:testerNum, tmAhnenNum:ahnNum});
+ 1741:     for (var i = 0; i < currentMatrix.details.testerMatchList.length; i++) {
+ 1742:       let thisMatch = currentMatrix.details.testerMatchList[i];
+ 1779:     for (var i =currentMatrix.details.testerMatchList.length - 1; i >= 0; i--) {
+ 1780:       let thisMatch = currentMatrix.details.testerMatchList[i];
+ 1782:         currentMatrix.details.testerMatchList.splice(i,1);
+ 1884:   currentMatrix.details.testerMatchList.push({tmID:0, tmMatrixID:currentMatrix.matrixID, tmAncestorWTNum:theAncestorWTNum, tmAncestorWTID:theWTID, tmTesterID:testerNum, tmAhnenNum:ahnNum});
+ 1888:     for (var i = 0; i < currentMatrix.details.testerMatchList.length; i++) {
+ 1889:       let thisMatch = currentMatrix.details.testerMatchList[i];
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 2959:   for (var i = 0; i < TheMatrixesDetails.testerMatchList.length; i++) {
+ 2960:     let thisMatch = TheMatrixesDetails.testerMatchList[i];
+
+23 matches across 4 files
+
+
+Searching 15 files for "api_url" (regex)
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+   77: 	var API_URL = 'https://api.wikitree.com/api.php';
+
+1 match in 1 file
+
+
+Searching 15 files for "action=" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 1827:   let relationshipFinderStarter = "https://www.wikitree.com/index.php?title=Special:Relationship&action=calculate&person1Name="+personObj.Name+"&person2Name=";
+
+~/Sites/WTapps/apps/apps/ggDNAmatrix.php:
+   94: 	 		let theURL = "https://uptergrove.com/GGdnaMatrix/GGdnaMatrixUpdater.php?action=" + SQLpseudoCmd;
+  128: 			url = `https://api.wikitree.com/api.php?appId=ggDNA&action=getPeople&resolveRedirect=1&fields=Id,Name,RealName,LastNameAtBirth,Derived.BirthNamePrivate,Derived.ShortName,LastNameCurrent,Derived.LongNamePrivate&keys=` + WTID;// wikitree.session.user_id;
+  129: 			// url = `https://api.wikitree.com/api.php?appId=ggDNA&action=getProfile&resolveRedirect=1&fields=Id,Name,RealName,LastNameAtBirth,Derived.BirthNamePrivate&key=` + WTID;// wikitree.session.user_id;
+  184: 				url = `https://api.wikitree.com/api.php?appId=ggDNA&action=` + action + `&resolveRedirect=1&fields=` + fieldList + `&keys=` + keys;// wikitree.session.user_id;
+  187: 					url = `https://api.wikitree.com/api.php?appId=ggDNA&action=` + action + `&resolveRedirect=1` + `&key=` + keys;// wikitree.session.user_id;
+  196: 					url = `https://api.wikitree.com/api.php?appId=ggDNA&action=` + action + `&resolveRedirect=1&fields=` + fieldList + ancestorsCritera + `&keys=` + keys;// wikitree.session.user_id;
+  307: 		headerMenuArray[0][3] = "https://api.wikitree.com/api.php?appId=ggDNA&action=clientLogin&returnURL=https://apps.wikitree.com/apps/clarke11007/apps/ggDNAmatrix.php";
+  541: 	    <form action="https://api.wikitree.com/api.php" method="POST">
+
+~/Sites/WTapps/js/WikiAppFunctions.js:
+   40: <skipped 710 characters> ....com/wiki/Special:Home" title="Your personalized WikiTree home page"><b>Nav Home Page</b></a></li>									<li><a class="pureCssMenui" target=_blank href="https://www.wikitree.com/wiki/Clarke-11007" title="Visit your WikiTree profile">Profile</a></li>									<li><a class="pureCssMenui" href="?ph=3&action=logout" title="Sign out of your WikiTree account">Logout</a></li>								</ul>						</li>					</ul>';
+   49: <skipped 709 characters> ....com/wiki/Special:Home" title="Your personalized WikiTree home page"><b>Nav Home Page</b></a></li>									<li><a class="pureCssMenui" target=_blank href="https://www.wikitree.com/wiki/Clarke-11007" title="Visit your WikiTree profile">Profile</a></li>									<li><a class="pureCssMenui" href="?ph=3&action=logout" title="Sign out of your WikiTree account">Logout</a></li>								</ul>						</li>					</ul>';
+   50: <skipped 710 characters> ....com/wiki/Special:Home" title="Your personalized WikiTree home page"><b>Nav Home Page</b></a></li>									<li><a class="pureCssMenui" target=_blank href="https://www.wikitree.com/wiki/Clarke-11007" title="Visit your WikiTree profile">Profile</a></li>									<li><a class="pureCssMenui" href="?ph=3&action=logout" title="Sign out of your WikiTree account">Logout</a></li>								</ul>						</li>					</ul>';
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 4221:   let relationshipFinderStarter = "https://www.wikitree.com/index.php?title=Special:Relationship&action=calculate&person1Name="+personObj.Name+"&person2Name=";
+
+~/Sites/WTapps/js/customVars_ggDNAmatrix.js:
+   76: 				 ["Force logout", "URL", "https://api.wikitree.com/api.php?action=clientLogin&doLogout=1&returnURL=https://apps.wikitree.com/apps/clarke11007/apps/ggDNAmatrix.php", "Force app to logout of server", false] ,
+
+14 matches across 5 files
+
+
+Searching 16 files for "CONTENT.JS" (regex)
+
+0 matches
+
+Searching 17 files for "ion awaittestscrossmatrix" (regex)
+
+0 matches
+
+Searching 17 files for "ion updateTestsCrossMatrix" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAcoreFns.js:
+ 1118: function updateTestsCrossMatrix () {
+
+~/Sites/WTapps/js/customFns_ggDNAmatrix.js:
+ 3248: function updateTestsCrossMatrix () {
+
+2 matches across 2 files
+
+
+Searching 17 files for "Unknown Person" (regex)
+
+0 matches
+
+Searching 17 files for "add gateway" (regex)
+
+~/Sites/WTapps/js/ggDNAmatrix/ggDNAancestors.js:
+  236:         "<TR id=addAncestorTR><TH colspan=2 align=center><button class='small bkgdDarkRed' onclick='addGatewayDescendant("+ancNum+");'>Add/Edit Gateway Descendant</button></TH></TR>" + 
+  266:   contentHTML =  "<TR><TD><h2>Add Gateway Descendant for " + ancestorFullName  + "</h2></TD></TR>";
+  456:   DIVhtml += "<BR><button onclick=addGatewayDescendantNow();>Add Gateway " + relToAnc + " now!</button>";
+
+3 matches in 1 file
